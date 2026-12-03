@@ -1,0 +1,1831 @@
+<!DOCTYPE html>
+<!-- R1 [Add]: Tienda navideña Express Aires del Sur. Todo el markup vive aquí (regla: nada de HTML en JS) -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- R6 [Add]: Google Analytics 4 (GA4) para medición de tráfico orgánico y clics a WhatsApp -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-KR7T7F2BEF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-KR7T7F2BEF');
+  </script>
+  <!-- R4 [Update]: SEO On-Page completo (title, description, canonical, Open Graph, Twitter Card y Schema.org) -->
+  <title>Electrodomésticos en Arequipa | Navidad Express Aires del Sur</title>
+  <meta name="description" content="Ofertas navideñas en electrodomésticos en Arequipa: lavadoras, refrigeradoras, Smart TV, parlantes, ollas y carritos a batería. C.C. Siglo XX (Avelino) · WhatsApp 996 006 144.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://express-aires-del-sur.netlify.app/">
+  <meta name="theme-color" content="#0b1d3a">
+
+  <!-- R4 [Add]: Metadatos Open Graph y Twitter Card para compartir en redes -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:site_name" content="Express Aires del Sur">
+  <meta property="og:title" content="Electrodomésticos en Arequipa | Ofertas Navidad Express Aires del Sur">
+  <meta property="og:description" content="Descuentos navideños hasta 23% en lavadoras, refrigeradoras, Smart TV, audio, cocina y campaña especial de carritos a batería en C.C. Siglo XX, Arequipa.">
+  <meta property="og:url" content="https://express-aires-del-sur.netlify.app/">
+  <meta property="og:image" content="https://express-aires-del-sur.netlify.app/assets/img/logo_express.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Electrodomésticos en Arequipa | Express Aires del Sur">
+  <meta name="twitter:description" content="Catálogo navideño de electrodomésticos y carritos a batería en C.C. Siglo XX (Avelino), Arequipa. Cotiza por WhatsApp 996 006 144.">
+  <meta name="twitter:image" content="https://express-aires-del-sur.netlify.app/assets/img/logo_express.png">
+
+  <link rel="icon" href="assets/img/logo_express.png">
+  <!-- R1.8 [Add]: Tipografías: Poppins (ventas) + Mountains of Christmas (acentos navideños) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- R4 [Add]: Datos estructurados Schema.org (ElectronicsStore) para SEO local en Arequipa -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ElectronicsStore",
+      "name": "Express Aires del Sur",
+      "url": "https://express-aires-del-sur.netlify.app/",
+      "logo": "https://express-aires-del-sur.netlify.app/assets/img/logo_express.png",
+      "image": "https://express-aires-del-sur.netlify.app/assets/img/logo_express.png",
+      "description": "Venta de electrodomésticos al por mayor y menor en Arequipa: lavadoras, refrigeradoras, Smart TV, parlantes, baterías de cocina, ventiladores y campaña navideña de carritos a batería para niños.",
+      "telephone": "+51996006144",
+      "priceRange": "S/ 99 - S/ 10,999",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "C.C. Siglo XX, Stand 1051-1052, Plataforma Comercial Siglo XX (Avelino)",
+        "addressLocality": "José Luis Bustamante y Rivero",
+        "addressRegion": "Arequipa",
+        "addressCountry": "PE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": -16.42622,
+        "longitude": -71.53770
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Arequipa"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "opens": "09:00",
+          "closes": "20:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.tiktok.com/@expressairesdelsur"
+      ]
+    }
+  </script>
+</head>
+<body>
+
+  <!-- R1.8 [Add]: Sprite de íconos SVG reutilizables (<use href="#i-...">) -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-jingle" viewBox="0 0 24 24">
+      <path d="M9.6 5.2a2.4 2.4 0 0 1 4.8 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      <circle cx="12" cy="14" r="8" fill="currentColor"/>
+      <path d="M5.6 13.2h12.8" stroke="rgba(90,50,0,.55)" stroke-width="1.5" stroke-linecap="round"/>
+      <circle cx="12" cy="17.4" r="1.5" fill="rgba(90,50,0,.6)"/>
+      <path d="M12 17.4v3.2" stroke="rgba(90,50,0,.55)" stroke-width="1.3" stroke-linecap="round"/>
+      <circle cx="9" cy="10.4" r="1.6" fill="rgba(255,255,255,.7)"/>
+    </symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.2l2.1 10.2a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.5L20.6 8H6.3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.6" fill="currentColor"/><circle cx="17" cy="20" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.16-.17.2-.35.22-.64.08-.3-.15-1.26-.47-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.07.15.2 2.1 3.2 5.08 4.49.71.3 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.76-.72 2-1.41.25-.7.25-1.29.18-1.42-.08-.12-.27-.2-.57-.34m-5.42 7.4h-.01a9.87 9.87 0 0 1-5.03-1.37l-.36-.22-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.88 9.88m8.41-18.3A11.82 11.82 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.95L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.9a11.82 11.82 0 0 0-3.48-8.41Z"/></symbol>
+    <!-- R2 [Add]: Logo vectorial de TikTok para mostrarlo junto a WhatsApp -->
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 0 0-.79-.05A6.34 6.34 0 0 0 3 15.28 6.34 6.34 0 0 0 9.34 21.6a6.34 6.34 0 0 0 6.34-6.34V8.76a8.2 8.2 0 0 0 4.79 1.52V6.84a4.84 4.84 0 0 1-.88-.15Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="m20 20-4-4" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-snow" viewBox="0 0 24 24"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5M3 10.5l3.7-.6L5.4 6.4M21 13.5l-3.7.6 1.3 3.5M3 13.5l3.7.6-1.3 3.5M21 10.5l-3.7-.6 1.3-3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v9H2zM13 9h4.5l3.5 3.5V15h-8z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><circle cx="6" cy="17.5" r="2" fill="currentColor"/><circle cx="17" cy="17.5" r="2" fill="currentColor"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="m8.5 12 2.5 2.5 4.5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><path d="M3 9h18v4H3zM5 13h14v8H5zM12 9v12" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M12 9C9 9 7 7.8 7 6.3 7 5 8 4 9.2 4 11 4 12 6.5 12 9Zm0 0c3 0 5-1.2 5-2.7C17 5 16 4 14.8 4 13 4 12 6.5 12 9Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/><path d="M8 9.5h8M8 12.5h5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z" fill="none" stroke="currentColor" stroke-width="1.9"/><circle cx="12" cy="10" r="2.6" fill="currentColor"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.9"/><path d="M12 7v5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6.5 7l1 13h9l1-13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 2.9 6.6 7.1.6-5.4 4.7 1.6 7-6.2-3.7-6.2 3.7 1.6-7L2 9.2l7.1-.6z" fill="currentColor"/></symbol>
+    <!-- R1.6 [Add]: Siluetas de reno y trineo para la animación del cielo -->
+    <symbol id="i-reindeer" viewBox="0 0 100 70">
+      <ellipse cx="45" cy="38" rx="24" ry="10.5" fill="currentColor"/>
+      <path d="M60 34 Q66 24 71 17" stroke="currentColor" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <ellipse cx="76" cy="16" rx="8.5" ry="5.6" fill="currentColor"/>
+      <path d="M72 11 L69 1 M70.5 6 L64 3 M78 11 L82 1 M80.5 6 L87 3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+      <path d="M61 44 L75 50 M57 46 L65 60 M30 44 L16 50 M34 46 L25 60" stroke="currentColor" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+      <circle cx="21" cy="33" r="3.5" fill="currentColor"/>
+    </symbol>
+    <symbol id="i-sleigh" viewBox="0 0 120 70">
+      <circle cx="58" cy="14" r="7" fill="#ffd9c0"/>
+      <path d="M50 12 Q58 -4 70 8 L74 4" stroke="#d62839" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <circle cx="75" cy="4" r="3.5" fill="#fff"/>
+      <path d="M50 14 Q58 26 66 14" fill="#fff"/>
+      <rect x="47" y="20" width="22" height="16" rx="6" fill="#d62839"/>
+      <path d="M10 26 Q10 48 30 48 L84 48 Q98 48 98 30 L98 26 Q82 34 60 34 L30 34 Q20 34 10 26Z" fill="currentColor"/>
+      <path d="M6 58 L92 58 Q108 58 108 46" stroke="currentColor" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <path d="M30 48 L26 58 M78 48 L82 58" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+      <rect x="22" y="22" width="16" height="12" rx="2" fill="#1f7a4d"/>
+      <path d="M30 22v12M22 28h16" stroke="#f4c542" stroke-width="2.4"/>
+    </symbol>
+  </svg>
+
+  <!-- R1.6 [Add]: Canvas de nieve a pantalla completa (lo anima app.js) -->
+  <canvas id="snow-canvas" class="snow-canvas" aria-hidden="true"></canvas>
+
+  <!-- R1.1 [Add]: Barra superior de anuncio navideño | R2 [Update]: Horario y TikTok -->
+  <div class="topbar">
+    <p class="topbar__text">
+      <svg class="topbar__icon" aria-hidden="true"><use href="#i-gift"/></svg>
+      <strong>Ofertas Navideñas</strong> hasta <strong>-23%</strong> · Todos los días 9:00 a.m. – 8:00 p.m. · WhatsApp
+      <a href="https://wa.me/51996006144" target="_blank" rel="noopener">996 006 144</a>
+      · TikTok
+      <a href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener">@expressairesdelsur</a>
+    </p>
+  </div>
+
+  <!-- R1.1 [Add]: Cabecera con logo, menú principal y acciones (sonido, nieve, carrito) -->
+  <header class="header" id="header">
+    <div class="header__inner container">
+      <a class="brand" href="#inicio" aria-label="Express Aires del Sur - Inicio">
+        <!-- R1.6 [Add]: Gorro de Santa sobre el logo -->
+        <svg class="brand__hat" viewBox="0 0 64 52" aria-hidden="true">
+          <path d="M6 40 C10 18 26 4 44 6 C54 7 60 16 58 26 L52 22 C50 30 40 36 30 38Z" fill="#d62839"/>
+          <path d="M44 6 C54 7 60 16 58 26" fill="none" stroke="#9e1b2b" stroke-width="2"/>
+          <circle cx="57" cy="28" r="6" fill="#fff"/>
+          <rect x="2" y="36" width="34" height="11" rx="5.5" fill="#fff" transform="rotate(-12 19 41)"/>
+        </svg>
+        <img class="brand__logo" src="assets/img/logo2_express.png" alt="Express Aires del Sur" width="190" height="65">
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Menú principal">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="#inicio" data-nav="inicio">Inicio</a></li>
+          <li><a class="nav__link nav__link--hot" href="#ofertas" data-nav="ofertas">Ofertas</a></li>
+          <li><a class="nav__link" href="#catalogo" data-nav="catalogo">Catálogo</a></li>
+          <li><a class="nav__link" href="#nosotros" data-nav="nosotros">Nosotros</a></li>
+          <li><a class="nav__link" href="#contactanos" data-nav="contactanos">Contáctanos</a></li>
+          <li><a class="nav__link" href="#ubicacion" data-nav="ubicacion">Ubicación</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" type="button" data-action="toggle-sound" aria-pressed="true" title="Sonido de cascabeles">
+          <svg aria-hidden="true"><use href="#i-sound"/></svg><span class="sr-only">Sonido</span>
+        </button>
+        <button class="icon-btn" type="button" data-action="toggle-snow" aria-pressed="true" title="Nieve">
+          <svg aria-hidden="true"><use href="#i-snow"/></svg><span class="sr-only">Nieve</span>
+        </button>
+        <button class="cart-btn" type="button" data-action="open-cart" aria-label="Abrir carrito">
+          <svg aria-hidden="true"><use href="#i-cart"/></svg>
+          <span class="cart-btn__count" data-cart-count>0</span>
+        </button>
+        <button class="icon-btn menu-btn" type="button" data-action="toggle-menu" aria-controls="main-nav" aria-expanded="false" title="Menú">
+          <svg aria-hidden="true"><use href="#i-menu"/></svg><span class="sr-only">Menú</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- R1.6 [Add]: Guirnalda de luces navideñas -->
+    <ul class="lights" aria-hidden="true">
+      <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+      <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+      <li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li><li></li>
+    </ul>
+  </header>
+
+  <main id="main">
+
+    <!-- ===================================================================
+         R1.1 [Add]: VISTA INICIO
+         =================================================================== -->
+    <section class="view" data-view="inicio" aria-labelledby="hero-title">
+
+      <!-- R1.6 [Add]: Hero nocturno con luna, renos, bolas colgantes y nieve acumulada -->
+      <div class="hero">
+        <div class="hero__sky" aria-hidden="true">
+          <span class="hero__moon"></span>
+          <div class="sleigh">
+            <svg class="sleigh__deer sleigh__deer--lead"><use href="#i-reindeer"/></svg>
+            <svg class="sleigh__deer"><use href="#i-reindeer"/></svg>
+            <svg class="sleigh__deer"><use href="#i-reindeer"/></svg>
+            <svg class="sleigh__body"><use href="#i-sleigh"/></svg>
+          </div>
+        </div>
+
+        <div class="ornaments" aria-hidden="true">
+          <span class="ornament ornament--red" style="--len:70px; --d:0s"><i class="ornament__ball"></i></span>
+          <span class="ornament ornament--gold" style="--len:120px; --d:.6s"><i class="ornament__ball"></i></span>
+          <span class="ornament ornament--green" style="--len:40px; --d:1.1s"><i class="ornament__ball"></i></span>
+          <span class="ornament ornament--pearl" style="--len:95px; --d:.3s"><i class="ornament__ball"></i></span>
+          <span class="ornament ornament--blue" style="--len:55px; --d:.9s"><i class="ornament__ball"></i></span>
+          <span class="ornament ornament--red" style="--len:110px; --d:1.4s"><i class="ornament__ball"></i></span>
+        </div>
+
+        <div class="hero__inner container">
+          <div class="hero__content">
+            <p class="hero__eyebrow festive">¡Feliz Navidad 2026 en Arequipa!</p>
+            <!-- R4 [Update]: Único H1 del documento optimizado con keyword local -->
+            <h1 class="hero__title" id="hero-title">
+              Electrodomésticos en <span class="text-gold">Arequipa</span> para tu hogar esta
+              <span class="festive festive--big">Navidad</span>
+            </h1>
+            <p class="hero__lead">Lavadoras, refrigeradoras, Smart TV, parlantes, ollas y ventiladores originales con <strong>garantía de fábrica y hasta 23% de ahorro</strong>. Arma tu carrito y cotiza por WhatsApp al instante.</p>
+            <div class="hero__cta">
+              <a class="btn btn--gold btn--lg" href="#ofertas">
+                <span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span>
+                Ver ofertas navideñas
+              </a>
+              <a class="btn btn--ghost btn--lg" href="#catalogo">Explorar catálogo</a>
+            </div>
+
+            <!-- R1.6 [Add]: Cuenta regresiva a Navidad (valores los pone app.js) -->
+            <div class="countdown" aria-label="Cuenta regresiva para Navidad">
+              <p class="countdown__label">Faltan para Navidad</p>
+              <div class="countdown__grid">
+                <div class="countdown__cell"><span data-countdown="days">00</span><small>días</small></div>
+                <div class="countdown__cell"><span data-countdown="hours">00</span><small>horas</small></div>
+                <div class="countdown__cell"><span data-countdown="minutes">00</span><small>min</small></div>
+                <div class="countdown__cell"><span data-countdown="seconds">00</span><small>seg</small></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- R1.3 [Add] / R4 [Update] / R5 [Update]: Vitrina con marco translúcido suave + Storm Breaker -->
+          <div class="showcase" aria-label="Ofertas estrella">
+            <div class="showcase__glow" aria-hidden="true"></div>
+            <figure class="showcase__item is-active">
+              <div class="showcase__frame"><img src="assets/img/tv5.png" alt="Smart TV Samsung Neo QLED 65 pulgadas en oferta navideña Arequipa" width="280" height="230" fetchpriority="high" decoding="async"></div>
+              <figcaption class="price-tag"><span>Neo QLED 65"</span><del>S/ 5,499</del><strong>S/ 4,499</strong></figcaption>
+            </figure>
+            <figure class="showcase__item">
+              <div class="showcase__frame"><img src="assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-rojo-portada.webp" alt="Carrito eléctrico Storm Breaker 12V 4 motores en oferta Arequipa" width="280" height="230" loading="lazy" decoding="async"></div>
+              <figcaption class="price-tag"><span>Storm Breaker 12V · 4 Motores</span><del>S/ 1,246</del><strong>S/ 1,079</strong></figcaption>
+            </figure>
+            <figure class="showcase__item">
+              <div class="showcase__frame"><img src="assets/img/lavadora5.png" alt="Lavadora LG AI DD ThinQ 22 kg en oferta Arequipa" width="280" height="230" loading="lazy" decoding="async"></div>
+              <figcaption class="price-tag"><span>LG AI DD 22 kg</span><del>S/ 3,499</del><strong>S/ 2,899</strong></figcaption>
+            </figure>
+            <figure class="showcase__item">
+              <div class="showcase__frame"><img src="assets/img/parlante3.png" alt="Parlante LG XBOOM XL7 en oferta navideña Arequipa" width="280" height="230" loading="lazy" decoding="async"></div>
+              <figcaption class="price-tag"><span>LG XBOOM XL7</span><del>S/ 1,799</del><strong>S/ 1,499</strong></figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <svg class="hero__drift" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M0 70 C120 30 240 100 380 70 C520 40 620 95 760 72 C900 48 1020 100 1160 70 C1280 45 1360 80 1440 60 L1440 120 L0 120Z" fill="#f8fafc"/>
+        </svg>
+      </div>
+
+      <!-- R1.8 [Add]: Franja de beneficios -->
+      <div class="container">
+        <ul class="perks reveal">
+          <li class="perk"><svg aria-hidden="true"><use href="#i-shield"/></svg><div><strong>Marcas originales</strong><span>Garantía oficial de fábrica</span></div></li>
+          <li class="perk"><svg aria-hidden="true"><use href="#i-truck"/></svg><div><strong>Entrega coordinada</strong><span>Acordamos el envío por WhatsApp</span></div></li>
+          <li class="perk"><svg aria-hidden="true"><use href="#i-chat"/></svg><div><strong>Asesoría personalizada</strong><span>Te ayudamos a elegir</span></div></li>
+          <li class="perk"><svg aria-hidden="true"><use href="#i-gift"/></svg><div><strong>Regalos navideños</strong><span>Precios especiales de temporada</span></div></li>
+        </ul>
+      </div>
+
+      <!-- R1.2 [Add]: Accesos rápidos a categorías (filtran el catálogo) -->
+      <div class="container section">
+        <header class="section__head reveal">
+          <p class="section__kicker">Compra por categoría</p>
+          <h2 class="section__title">Todo para tu hogar en un solo lugar</h2>
+        </header>
+        <div class="categories">
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="lavadoras">
+            <img src="assets/img/lavadora2.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Lavadoras</span><span class="category-tile__count" data-category-count="lavadoras">0 productos</span>
+          </button>
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="refrigeradoras">
+            <img src="assets/img/refri4.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Refrigeradoras</span><span class="category-tile__count" data-category-count="refrigeradoras">0 productos</span>
+          </button>
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="televisores">
+            <img src="assets/img/tv1.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Televisores</span><span class="category-tile__count" data-category-count="televisores">0 productos</span>
+          </button>
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="audio">
+            <img src="assets/img/parlante3.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Audio y parlantes</span><span class="category-tile__count" data-category-count="audio">0 productos</span>
+          </button>
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="cocina">
+            <img src="assets/img/ollas5.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Cocina</span><span class="category-tile__count" data-category-count="cocina">0 productos</span>
+          </button>
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="ventiladores">
+            <img src="assets/img/ventiladora2.png" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Ventiladores</span><span class="category-tile__count" data-category-count="ventiladores">0 productos</span>
+          </button>
+          <!-- R5 [Add]: Acceso rápido a la nueva categoría de Carritos a batería -->
+          <button class="category-tile reveal" type="button" data-action="goto-category" data-category="carros">
+            <img src="assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-rojo-portada.webp" alt="" width="120" height="82" loading="lazy" decoding="async"><span class="category-tile__name">Carritos a batería</span><span class="category-tile__count" data-category-count="carros">0 productos</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- R1.3 [Add] / R5 [Update]: Destacados navideños sobre fondo claro armónico -->
+      <div class="section section--festive">
+        <div class="container">
+          <header class="section__head reveal">
+            <p class="section__kicker section__kicker--festive festive">Regalos que enamoran</p>
+            <h2 class="section__title">Las mejores ofertas de la temporada</h2>
+          </header>
+          <div class="product-grid" id="featured-grid"></div>
+          <div class="section__more">
+            <a class="btn btn--gold btn--lg" href="#ofertas">
+              <span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span>
+              Ver todas las ofertas
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- R4 [Add] / R5 [Update]: Sección completa ofreciendo los 16 carros de Express Aires del Sur -->
+      <div class="container section" id="coleccion-carros">
+        <aside class="promo-cars reveal" aria-labelledby="promo-cars-title">
+          <div class="promo-cars__content">
+            <p class="promo-cars__badge">Campaña Especial de Diciembre · 16 Modelos</p>
+            <h2 class="promo-cars__title" id="promo-cars-title">Colección Completa de Carritos y Vehículos Infantiles</h2>
+            <p class="promo-cars__text">Descubre toda nuestra colección navideña de <strong>carritos a batería 6V, 12V y 24V, UTV todo terreno, motos y scooters</strong> con luces LED, música y control remoto parental. Haz clic en cualquier modelo para ver sus colores reales y ficha completa.</p>
+            <ul class="promo-cars__highlights">
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>16 modelos disponibles con precios de campaña navideña</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Colores interactivos en la ficha técnica y recojo en C.C. Siglo XX (Avelino)</span></li>
+              <li><svg aria-hidden="true"><use href="#i-check"/></svg><span>Agrega tu favorito al carrito o cotiza al instante por WhatsApp</span></li>
+            </ul>
+            <div class="social-actions">
+              <a class="btn btn--whatsapp btn--lg" href="https://wa.me/51996006144?text=Hola%20Express%20Aires%20del%20Sur%2C%20quisiera%20consultar%20por%20la%20colecci%C3%B3n%20navide%C3%B1a%20de%20carritos%20a%20bater%C3%ADa." target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                Cotizar carritos por WhatsApp
+              </a>
+              <a class="btn btn--tiktok btn--lg" href="https://www.tiktok.com/@expressairesdelsur/video/7566764304943303943" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+                Ver video en TikTok
+              </a>
+            </div>
+          </div>
+          <div class="promo-cars__visual">
+            <div class="promo-cars__emblem">
+              <img src="assets/img/carros/raptorx1-3680021-2SR/portada/raptorx1-verde-portada.webp" alt="Cuatrimoto eléctrica Raptor X1 Express Aires del Sur" width="220" height="160" loading="lazy" decoding="async">
+              <span class="festive">¡El regalo soñado!</span>
+              <small>Stock navideño · Arequipa</small>
+            </div>
+          </div>
+        </aside>
+
+        <!-- R5 [Add]: Grilla completa de los 16 carros clonada por app.js desde #catalog-grid -->
+        <div class="cars-collection__head reveal">
+          <h3>Todos los modelos disponibles (<span data-category-count="carros">16 productos</span>)</h3>
+          <button class="link-btn" type="button" data-action="goto-category" data-category="carros">Filtrar solo carritos en catálogo</button>
+        </div>
+        <div class="product-grid" id="cars-grid"></div>
+      </div>
+
+      <!-- R4 [Add]: Guía de Compra Navideña / FAQ con <details>/<summary> (contenido de valor y SEO) -->
+      <div class="container section faq-section">
+        <header class="section__head reveal">
+          <p class="section__kicker">Guía de compra navideña</p>
+          <h2 class="section__title">Preguntas frecuentes antes de comprar</h2>
+        </header>
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>¿Cómo funciona el pedido por WhatsApp sin pasarela de pago?</summary>
+            <p>Agrega al carrito los electrodomésticos que te interesan y haz clic en <strong>Pedir por WhatsApp</strong>. Se enviará automáticamente el resumen al <strong>+51 996 006 144</strong> para confirmar stock real, coordinar recojo en tienda o programar el envío en Arequipa.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Qué garantía tienen las lavadoras, refrigeradoras y televisores?</summary>
+            <p>Todos nuestros equipos son nuevos en caja sellada y cuentan con <strong>garantía oficial de fábrica</strong> (de 1 año en el producto y hasta 10 o 25 años en motores y compresores Inverter en marcas como LG, Samsung e Indurama).</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo elegir la capacidad correcta de lavadora o refrigeradora?</summary>
+            <p>Para parejas o familias de 2 a 3 personas recomendamos refrigeradoras de <strong>196 L a 374 L</strong> y lavadoras de <strong>13 kg a 17 kg</strong>. Para familias grandes o lavado de edredones, elige lavadoras de <strong>18 kg a 22 kg</strong> y refrigeradoras Side by Side de <strong>428 L a 699 L</strong>.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Cómo elegir un carrito a batería seguro para niños esta Navidad?</summary>
+            <p>Para niños de 1 a 4 años elige modelos con <strong>control remoto parental y cinturón de seguridad</strong>; para niños de 4 a 7 años busca baterías de 12V con doble motor y ruedas resistentes. Escríbenos por WhatsApp para recomendarte el modelo ideal según la edad.</p>
+          </details>
+          <details class="faq-item">
+            <summary>¿Dónde están ubicados y en qué horario atienden?</summary>
+            <p>Nuestra sede principal está en el <strong>C.C. Siglo XX, Stand 1051-1052 (Plataforma Comercial Siglo XX · Avelino), José Luis Bustamante y Rivero, Arequipa</strong>. Atendemos <strong>todos los días de 9:00 a.m. a 8:00 p.m.</strong> y contamos con 7 tiendas con variedad de artículos.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         R1.3 [Add]: VISTA OFERTAS — grupos por categoría.
+         app.js clona aquí las tarjetas con data-offer="true" del catálogo.
+         =================================================================== -->
+    <section class="view" data-view="ofertas" aria-labelledby="ofertas-title" hidden>
+      <div class="page-hero page-hero--red">
+        <div class="container">
+          <p class="page-hero__kicker festive">Ofertas Navideñas</p>
+          <!-- R4 [Update]: H2 para mantener un único H1 semántico en todo el documento -->
+          <h2 class="page-hero__title" id="ofertas-title">Descuentos especiales de temporada</h2>
+          <p class="page-hero__lead"><strong data-stat="offers">0</strong> productos rebajados por tiempo limitado. Haz clic en cualquier imagen para ver su ficha completa.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="offer-group" data-offer-group="lavadoras">
+          <h2 class="offer-group__title"><span>Lavadoras</span></h2>
+          <div class="product-grid" data-offers-grid="lavadoras"></div>
+        </div>
+        <div class="offer-group" data-offer-group="refrigeradoras">
+          <h2 class="offer-group__title"><span>Refrigeradoras</span></h2>
+          <div class="product-grid" data-offers-grid="refrigeradoras"></div>
+        </div>
+        <div class="offer-group" data-offer-group="televisores">
+          <h2 class="offer-group__title"><span>Televisores</span></h2>
+          <div class="product-grid" data-offers-grid="televisores"></div>
+        </div>
+        <div class="offer-group" data-offer-group="audio">
+          <h2 class="offer-group__title"><span>Audio y parlantes</span></h2>
+          <div class="product-grid" data-offers-grid="audio"></div>
+        </div>
+        <div class="offer-group" data-offer-group="cocina">
+          <h2 class="offer-group__title"><span>Cocina</span></h2>
+          <div class="product-grid" data-offers-grid="cocina"></div>
+        </div>
+        <div class="offer-group" data-offer-group="ventiladores">
+          <h2 class="offer-group__title"><span>Ventiladores</span></h2>
+          <div class="product-grid" data-offers-grid="ventiladores"></div>
+        </div>
+        <!-- R5 [Add]: Grupo de ofertas navideñas para Carritos a batería -->
+        <div class="offer-group" data-offer-group="carros">
+          <h2 class="offer-group__title"><span>Carritos y vehículos infantiles</span></h2>
+          <div class="product-grid" data-offers-grid="carros"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         R1.2 [Add]: VISTA CATÁLOGO — FUENTE DE VERDAD de todos los productos.
+         Cada .product-card guarda sus datos en atributos data-*.
+         =================================================================== -->
+    <section class="view" data-view="catalogo" aria-labelledby="catalogo-title" hidden>
+      <div class="page-hero page-hero--green">
+        <div class="container">
+          <p class="page-hero__kicker festive">Catálogo completo</p>
+          <!-- R4 [Update]: H2 para mantener un único H1 semántico -->
+          <h2 class="page-hero__title" id="catalogo-title">Encuentra el regalo perfecto</h2>
+          <p class="page-hero__lead">Productos con precio normal y con oferta navideña. Filtra, busca y ordena a tu gusto.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <!-- R1.2 [Add]: Barra de filtros -->
+        <div class="toolbar">
+          <div class="chips" role="group" aria-label="Filtrar por categoría">
+            <button class="chip is-active" type="button" data-filter="all">Todos</button>
+            <button class="chip" type="button" data-filter="lavadoras">Lavadoras</button>
+            <button class="chip" type="button" data-filter="refrigeradoras">Refrigeradoras</button>
+            <button class="chip" type="button" data-filter="televisores">Televisores</button>
+            <button class="chip" type="button" data-filter="audio">Audio</button>
+            <button class="chip" type="button" data-filter="cocina">Cocina</button>
+            <button class="chip" type="button" data-filter="ventiladores">Ventiladores</button>
+            <!-- R5 [Add]: Filtro de categoría Carritos -->
+            <button class="chip" type="button" data-filter="carros">Carritos</button>
+          </div>
+          <div class="toolbar__row">
+            <label class="search">
+              <svg aria-hidden="true"><use href="#i-search"/></svg>
+              <input type="search" id="catalog-search" placeholder="Buscar: Samsung, 55&quot;, 19 kg..." autocomplete="off">
+            </label>
+            <label class="switch">
+              <input type="checkbox" id="only-offers">
+              <span class="switch__track" aria-hidden="true"></span>
+              <span>Solo ofertas</span>
+            </label>
+            <label class="select">
+              <span class="sr-only">Ordenar</span>
+              <select id="catalog-sort">
+                <option value="featured">Destacados</option>
+                <option value="price-asc">Precio: menor a mayor</option>
+                <option value="price-desc">Precio: mayor a menor</option>
+                <option value="discount">Mayor descuento</option>
+                <option value="name">Nombre A-Z</option>
+              </select>
+            </label>
+          </div>
+          <p class="toolbar__count" id="catalog-count" aria-live="polite"></p>
+        </div>
+
+        <div class="product-grid" id="catalog-grid">
+
+          <!-- ---------- LAVADORAS ---------- -->
+          <article class="product-card" data-id="lav-01" data-category="lavadoras" data-offer="true" data-price="1049" data-old-price="1299" data-stock="12"
+            data-dimensions="60 × 63 × 98 cm (an × prof × alto)" data-colors="Middle Black:#3a3b3e" data-warranty="1 año de garantía de fábrica LG"
+            data-features="Sistema TurboDrum|Limpieza de tina|Lavado rápido|Smart Diagnosis|Eficiencia energética A"
+            data-description="Lavadora de carga superior con sistema TurboDrum: el tambor y el pulsador giran en direcciones opuestas para un lavado más profundo sin maltratar la ropa. Ideal para familias de 3 a 4 personas.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-19%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora1.png" alt="Lavadora LG TurboDrum 13 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Lavadora LG TurboDrum 13 kg</h3>
+              <p class="product-card__spec">13 kg · Carga superior</p>
+              <p class="product-card__prices"><del>S/ 1,299</del><strong>S/ 1,049</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-02" data-category="lavadoras" data-offer="false" data-price="1899" data-stock="8"
+            data-dimensions="63 × 67 × 105 cm (an × prof × alto)" data-colors="Negro:#151515" data-warranty="10 años en motor Smart Inverter · 1 año en el producto"
+            data-features="Motor Smart Inverter|Sistema TurboDrum|Limpieza de tina|Lavado rápido|Smart Diagnosis|Eficiencia energética A"
+            data-description="Gran capacidad de 17 kg con motor Smart Inverter silencioso y eficiente. Lava edredones y cargas familiares grandes con el poder del TurboDrum.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora2.png" alt="Lavadora LG Smart Inverter 17 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Lavadora LG Smart Inverter 17 kg</h3>
+              <p class="product-card__spec">17 kg · Smart Inverter</p>
+              <p class="product-card__prices"><strong>S/ 1,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-03" data-category="lavadoras" data-offer="true" data-price="1899" data-old-price="2299" data-stock="10"
+            data-dimensions="64 × 67 × 108 cm (an × prof × alto)" data-colors="Inox Gray:#5d6066" data-warranty="10 años en motor Digital Inverter · 1 año en el producto"
+            data-features="Tecnología EcoBubble|Lavado intenso|Suavizante profundo|Final diferido|Magic Filter|Eficiencia energética A"
+            data-description="Lavadora Samsung de 19 kg con burbujas EcoBubble que disuelven el detergente y penetran las fibras más rápido, incluso con agua fría. Motor Digital Inverter duradero y silencioso.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-17%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora3.png" alt="Lavadora Samsung EcoBubble 19 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Lavadora Samsung EcoBubble 19 kg</h3>
+              <p class="product-card__spec">19 kg · Digital Inverter</p>
+              <p class="product-card__prices"><del>S/ 2,299</del><strong>S/ 1,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-04" data-category="lavadoras" data-offer="false" data-price="1799" data-stock="9"
+            data-dimensions="64 × 67 × 105 cm (an × prof × alto)" data-colors="Black Caviar:#141414" data-warranty="10 años en motor Digital Inverter · 1 año en el producto"
+            data-features="Tecnología EcoBubble|Lavado intenso|Suavizante profundo|Final diferido|Magic Filter|Eficiencia energética A"
+            data-description="Elegante acabado negro y 17 kg de capacidad. El Magic Filter atrapa pelusas y el programa de Final Diferido te permite programar a qué hora termina el lavado.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora4.png" alt="Lavadora Samsung EcoBubble 17 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Lavadora Samsung EcoBubble 17 kg</h3>
+              <p class="product-card__spec">17 kg · Digital Inverter</p>
+              <p class="product-card__prices"><strong>S/ 1,799</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-05" data-category="lavadoras" data-offer="true" data-price="2899" data-old-price="3499" data-stock="5"
+            data-dimensions="70 × 72 × 112 cm (an × prof × alto)" data-colors="Negro mate:#2e2f34" data-warranty="10 años en motor Inverter Direct Drive · 1 año en el producto"
+            data-features="AI DD: inteligencia artificial|Conectividad Wi-Fi ThinQ|TurboWash|6 movimientos de lavado|Motor Inverter Direct Drive|Eficiencia energética A"
+            data-description="Nuevo modelo con inteligencia artificial AI DD que detecta el peso y tipo de tela para elegir el movimiento ideal. Controla tu lavadora desde el celular con LG ThinQ. ¡El regalo top para el hogar!">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-17%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora5.png" alt="Lavadora LG AI DD ThinQ 22 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Lavadora LG AI DD ThinQ 22 kg</h3>
+              <p class="product-card__spec">22 kg · Inteligencia Artificial</p>
+              <p class="product-card__prices"><del>S/ 3,499</del><strong>S/ 2,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-06" data-category="lavadoras" data-offer="false" data-price="1349" data-stock="14"
+            data-dimensions="62 × 64 × 102 cm (an × prof × alto)" data-colors="Gris grafito:#5b5e63" data-warranty="1 año de garantía Indurama"
+            data-features="Sistema One Touch|Panel digital LED|8 programas automáticos|Eficiencia energética A"
+            data-description="Lavadora Indurama de 18 kg fácil de usar: con un solo toque (One Touch) elige el programa ideal. Panel digital LED y 8 programas automáticos para todo tipo de prendas.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora6.png" alt="Lavadora Indurama One Touch 18 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Indurama</p>
+              <h3 class="product-card__name">Lavadora Indurama One Touch 18 kg</h3>
+              <p class="product-card__spec">18 kg · 8 programas</p>
+              <p class="product-card__prices"><strong>S/ 1,349</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="lav-07" data-category="lavadoras" data-offer="false" data-price="2199" data-stock="7"
+            data-dimensions="64 × 67 × 108 cm (an × prof × alto)" data-colors="Black Caviar:#1d1e22" data-warranty="10 años en motor Digital Inverter · 1 año en el producto"
+            data-features="Lavado con burbujas EcoBubble|Motor Digital Inverter|Lavado intenso para manchas difíciles|Suavizante profundo|Eficiencia energética A"
+            data-description="Nuevo modelo Samsung de 19 kg. Elimina manchas difíciles con el programa Lavado Intenso y deja una fragancia duradera gracias al Suavizante Profundo.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/lavadora7.png" alt="Lavadora Samsung Digital Inverter 19 kg" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Lavadora Samsung Digital Inverter 19 kg</h3>
+              <p class="product-card__spec">19 kg · EcoBubble</p>
+              <p class="product-card__prices"><strong>S/ 2,199</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- REFRIGERADORAS ---------- -->
+          <article class="product-card" data-id="ref-01" data-category="refrigeradoras" data-offer="true" data-price="899" data-old-price="1099" data-stock="15"
+            data-dimensions="55 × 60 × 143 cm (an × prof × alto)" data-colors="Acero inoxidable:#a9adb2" data-warranty="1 año de garantía Mabe"
+            data-features="Ahorra hasta 45% de energía|Sistema No Frost|Bandejas de vidrio templado|Diseño moderno que se integra a tu cocina"
+            data-description="Refrigeradora Mabe de dos puertas con 196 litros, perfecta para parejas o familias pequeñas. Tecnología que optimiza la energía y la conservación de tus alimentos.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-18%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri1.png" alt="Refrigeradora Mabe Top Mount 196 L" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Mabe</p>
+              <h3 class="product-card__name">Refrigeradora Mabe Top Mount 196 L</h3>
+              <p class="product-card__spec">196 litros · No Frost</p>
+              <p class="product-card__prices"><del>S/ 1,099</del><strong>S/ 899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ref-02" data-category="refrigeradoras" data-offer="false" data-price="3299" data-stock="6"
+            data-dimensions="91 × 70 × 178 cm (an × prof × alto)" data-colors="Inox gris:#7b7f85" data-warranty="25 años en compresor Inverter · 1 año en el producto"
+            data-features="Compresor Inverter|Control digital externo|Dispensador de agua|Iluminación LED interna|Eficiencia energética A"
+            data-description="Side by Side Indurama de 529 litros con dispensador de agua en la puerta y control digital externo. Enorme espacio para las cenas navideñas y toda la temporada.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri2.png" alt="Refrigeradora Side by Side Indurama 529 L inox" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Indurama</p>
+              <h3 class="product-card__name">Refrigeradora Side by Side Indurama 529 L</h3>
+              <p class="product-card__spec">529 litros · Dispensador</p>
+              <p class="product-card__prices"><strong>S/ 3,299</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ref-03" data-category="refrigeradoras" data-offer="true" data-price="2899" data-old-price="3399" data-stock="4"
+            data-dimensions="91 × 70 × 178 cm (an × prof × alto)" data-colors="Negro:#232427" data-warranty="25 años en compresor Inverter · 1 año en el producto"
+            data-features="Compresor Inverter|Control digital externo|Dispensador de agua|Iluminación LED interna|Eficiencia energética A"
+            data-description="La versión en elegante acabado negro de la Side by Side Indurama de 529 litros. Compresor Inverter con 25 años de garantía y dispensador de agua fría.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-15%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri3.png" alt="Refrigeradora Side by Side Indurama 529 L negra" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Indurama</p>
+              <h3 class="product-card__name">Refrigeradora Side by Side Indurama 529 L Black</h3>
+              <p class="product-card__spec">529 litros · Inverter</p>
+              <p class="product-card__prices"><del>S/ 3,399</del><strong>S/ 2,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ref-04" data-category="refrigeradoras" data-offer="false" data-price="2499" data-stock="9"
+            data-dimensions="70 × 73 × 172 cm (an × prof × alto)" data-colors="Platinum Silver:#b6b9bd" data-warranty="10 años en compresor Smart Inverter · 1 año en el producto"
+            data-features="DoorCooling+|Conectividad Wi-Fi ThinQ|Hygiene Fresh|Multi Air Flow|Dispensador de agua|Eficiencia energética A"
+            data-description="Refrigeradora LG de 374 litros con DoorCooling+ que enfría 35% más rápido y de forma uniforme. Hygiene Fresh elimina bacterias y olores. Nuevo modelo con Wi-Fi.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri4.png" alt="Refrigeradora LG Smart Inverter 374 L" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Refrigeradora LG Smart Inverter 374 L</h3>
+              <p class="product-card__spec">374 litros · DoorCooling+</p>
+              <p class="product-card__prices"><strong>S/ 2,499</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ref-05" data-category="refrigeradoras" data-offer="true" data-price="10999" data-old-price="12999" data-stock="2"
+            data-dimensions="91 × 72 × 183 cm (an × prof × alto)" data-colors="Blanco glam:#f2f2f0" data-warranty="10 años en compresor Digital Inverter · 1 año en el producto"
+            data-features="AI Vision Inside: reconoce tus alimentos|Pantalla AI Family Hub+|Triple Cooling|Dual Auto Ice Maker|SmartThings|Eficiencia energética A"
+            data-description="La joya de la cocina: refrigeradora Samsung Bespoke de 4 puertas y 699 litros con pantalla táctil Family Hub, cámara con IA que identifica tus alimentos y doble fabricador de hielo.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-15%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri5.png" alt="Refrigeradora Samsung Bespoke AI Family Hub 699 L" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Refrigeradora Samsung Bespoke AI Family Hub 699 L</h3>
+              <p class="product-card__spec">699 litros · Pantalla AI</p>
+              <p class="product-card__prices"><del>S/ 12,999</del><strong>S/ 10,999</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ref-06" data-category="refrigeradoras" data-offer="false" data-price="2699" data-stock="7"
+            data-dimensions="84 × 66 × 177 cm (an × prof × alto)" data-colors="Inox:#9a9ea3" data-warranty="10 años en compresor Inverter · 1 año en el producto"
+            data-features="Compresor Inverter|Control digital interno|Iluminación LED interna|Eficiencia energética A"
+            data-description="Side by Side Indurama de 428 litros con puertas lisas de acabado inox. Diseño minimalista, compresor Inverter eficiente y amplios compartimentos.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/refri6.png" alt="Refrigeradora Side by Side Indurama 428 L" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Indurama</p>
+              <h3 class="product-card__name">Refrigeradora Side by Side Indurama 428 L</h3>
+              <p class="product-card__spec">428 litros · Inverter</p>
+              <p class="product-card__prices"><strong>S/ 2,699</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- TELEVISORES ---------- -->
+          <article class="product-card" data-id="tv-01" data-category="televisores" data-offer="true" data-price="2299" data-old-price="2799" data-stock="10"
+            data-dimensions="123 × 71 × 6 cm (sin base)" data-colors="Negro:#111111" data-warranty="1 año de garantía Samsung"
+            data-features="Tecnología Mini LED|Resolución 4K UHD|Modelo 2026|Smart TV Tizen|HDR"
+            data-description="Smart TV Samsung Mini LED M70H de 55 pulgadas, modelo 2026. Miles de micro LEDs para negros más profundos y colores intensos. Ideal para las películas navideñas en familia.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-18%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv1.png" alt="Smart TV Samsung Mini LED 55 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Smart TV Samsung Mini LED 55" M70H</h3>
+              <p class="product-card__spec">55" · Mini LED 4K</p>
+              <p class="product-card__prices"><del>S/ 2,799</del><strong>S/ 2,299</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-02" data-category="televisores" data-offer="false" data-price="2599" data-stock="8"
+            data-dimensions="122 × 71 × 7 cm (sin base)" data-colors="Negro:#111111" data-warranty="1 año de garantía TCL"
+            data-features="QD-Mini LED|144 Hz VRR para gaming|Procesador TSR AiPQ|Diseño slim|Google TV"
+            data-description="TCL QD-Mini LED de 55 pulgadas con tasa de refresco de 144 Hz: perfecto para gamers y deportes. Diseño ultradelgado y Google TV con todas tus apps.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv2.png" alt="Smart TV TCL QD-Mini LED 55 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">TCL</p>
+              <h3 class="product-card__name">Smart TV TCL QD-Mini LED 55"</h3>
+              <p class="product-card__spec">55" · 144 Hz VRR</p>
+              <p class="product-card__prices"><strong>S/ 2,599</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-03" data-category="televisores" data-offer="true" data-price="649" data-old-price="799" data-stock="20"
+            data-dimensions="72 × 43 × 8 cm (sin base)" data-colors="Negro:#111111|Plata:#a7a9ac" data-warranty="1 año de garantía Hyundai"
+            data-features="Panel QLED|Resolución HD|HDR10|Dolby Audio|Google TV"
+            data-description="Smart TV Hyundai de 32 pulgadas con panel QLED y Google TV. Compacto y perfecto para dormitorios o la cocina. Un regalo práctico a un precio increíble.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-19%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv3.png" alt="Smart TV Hyundai QLED 32 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Hyundai</p>
+              <h3 class="product-card__name">Smart TV Hyundai QLED 32" Google TV</h3>
+              <p class="product-card__spec">32" · QLED HD</p>
+              <p class="product-card__prices"><del>S/ 799</del><strong>S/ 649</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-04" data-category="televisores" data-offer="false" data-price="2899" data-stock="9"
+            data-dimensions="145 × 83 × 6 cm (sin base)" data-colors="Negro:#111111" data-warranty="1 año de garantía Samsung"
+            data-features="Crystal UHD 4K|Samsung Vision AI|HDR10+|Diseño MetalStream|Sonido adaptativo"
+            data-description="Pantalla gigante de 65 pulgadas Crystal UHD modelo 2026 con Samsung Vision AI que mejora la imagen escena por escena. Escalador 4K para que todo se vea nítido.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv4.png" alt="Smart TV Samsung Crystal UHD 65 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Smart TV Samsung Crystal UHD 65"</h3>
+              <p class="product-card__spec">65" · 4K Vision AI</p>
+              <p class="product-card__prices"><strong>S/ 2,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-05" data-category="televisores" data-offer="true" data-price="4499" data-old-price="5499" data-stock="4"
+            data-dimensions="145 × 83 × 3 cm (sin base)" data-colors="Titan Black:#1a1a1d" data-warranty="2 años de garantía Samsung"
+            data-features="Neo QLED con Quantum Mini LED|Tasa de refresco 120 Hz|7 años de actualizaciones|Control remoto con panel solar|Samsung Vision AI"
+            data-description="Samsung Neo QLED de 65 pulgadas: brillo extremo, contraste preciso y 120 Hz para una imagen fluida. Incluye 7 años de actualizaciones del sistema y 2 años de garantía.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-18%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv5.png" alt="Smart TV Samsung Neo QLED 65 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Smart TV Samsung Neo QLED 65"</h3>
+              <p class="product-card__spec">65" · 120 Hz</p>
+              <p class="product-card__prices"><del>S/ 5,499</del><strong>S/ 4,499</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-06" data-category="televisores" data-offer="false" data-price="2199" data-stock="11"
+            data-dimensions="124 × 72 × 8 cm (sin base)" data-colors="Negro:#111111" data-warranty="1 año de garantía LG"
+            data-features="NanoCell 4K UHD con IA|Nuevo Magic Remote AI|Botón LG AI|Acceso directo a Netflix, Prime Video y Disney+|webOS"
+            data-description="LG NANO 4K UHD AI modelo 2026 con colores puros gracias a la tecnología NanoCell. Incluye el nuevo Magic Remote AI con puntero direccional y botón de inteligencia artificial.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv6.png" alt="Smart TV LG NANO 4K UHD AI" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Smart TV LG NANO 4K UHD AI 55"</h3>
+              <p class="product-card__spec">55" · NanoCell 4K</p>
+              <p class="product-card__prices"><strong>S/ 2,199</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tv-07" data-category="televisores" data-offer="false" data-price="3999" data-stock="5"
+            data-dimensions="167 × 96 × 6 cm (sin base)" data-colors="Negro:#111111" data-warranty="1 año de garantía Samsung"
+            data-features="Crystal UHD 4K|Samsung Vision AI|HDR10+|Diseño MetalStream|Sonido adaptativo"
+            data-description="Experiencia de cine en casa con 75 pulgadas Crystal UHD modelo 2026. Samsung Vision AI ajusta imagen y sonido automáticamente según lo que estés viendo.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/tv7.png" alt="Smart TV Samsung Crystal UHD 75 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Smart TV Samsung Crystal UHD 75"</h3>
+              <p class="product-card__spec">75" · 4K Vision AI</p>
+              <p class="product-card__prices"><strong>S/ 3,999</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- AUDIO Y PARLANTES ---------- -->
+          <article class="product-card" data-id="aud-01" data-category="audio" data-offer="true" data-price="3299" data-old-price="3999" data-stock="5"
+            data-dimensions="41.8 × 110.6 × 41.8 cm (an × alto × prof)" data-colors="Negro:#161618" data-warranty="1 año de garantía Sony"
+            data-features="Modo ULT Power Sound|Incluye micrófono inalámbrico|Entradas para karaoke y guitarra|Asa y ruedas|Party Connect y TV Sound Booster|Bluetooth"
+            data-description="Torre de sonido Sony ULT TOWER 10 para armar la mejor fiesta de Navidad y Año Nuevo. Potentes bajos ULT, luces 360°, ruedas para moverla fácil y micrófono inalámbrico incluido.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-18%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante1.png" alt="Torre de Sonido Sony ULT Tower 10" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Sony</p>
+              <h3 class="product-card__name">Torre de Sonido Sony ULT Tower 10</h3>
+              <p class="product-card__spec">Karaoke · Micrófono incluido</p>
+              <p class="product-card__prices"><del>S/ 3,999</del><strong>S/ 3,299</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-02" data-category="audio" data-offer="false" data-price="1199" data-stock="11"
+            data-dimensions="29.7 × 14.9 × 14.1 cm" data-colors="Negro:#1a1a1c" data-warranty="1 año de garantía JBL"
+            data-features="Correa resistente para llevar|Bajos profundos JBL Pro Sound|Bluetooth 5.3|Resistente al agua y polvo|Batería de larga duración"
+            data-description="Parlante portátil JBL Xtreme con asa superior tejida y sonido potente en exteriores o interiores. Ideal para llevar la música navideña a reuniones y paseos.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante2.png" alt="Parlante Portátil JBL Xtreme" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">JBL</p>
+              <h3 class="product-card__name">Parlante Portátil JBL Xtreme</h3>
+              <p class="product-card__spec">Portátil · Bluetooth</p>
+              <p class="product-card__prices"><strong>S/ 1,199</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-03" data-category="audio" data-offer="true" data-price="1499" data-old-price="1799" data-stock="8"
+            data-dimensions="31 × 70 × 31.6 cm" data-colors="Negro:#18181b" data-warranty="1 año de garantía LG"
+            data-features="250 W de potencia|Pantalla Pixel Art personalizable|Hasta 20 horas de batería|Anillo de luz LED multicolor|Bluetooth y USB"
+            data-description="Parlante LG XBOOM XL7 de 250 W con pantalla Pixel Art animada donde puedes mostrar mensajes navideños. Hasta 20 horas de batería para celebrar sin cables.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-17%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante3.png" alt="Parlante LG XBOOM XL7 250 W" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">LG</p>
+              <h3 class="product-card__name">Parlante LG XBOOM XL7 250 W</h3>
+              <p class="product-card__spec">250 W · Pantalla Pixel Art</p>
+              <p class="product-card__prices"><del>S/ 1,799</del><strong>S/ 1,499</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-04" data-category="audio" data-offer="false" data-price="1899" data-stock="7"
+            data-dimensions="32 × 51 × 32 cm" data-colors="Negro:#17171a" data-warranty="1 año de garantía Sony"
+            data-features="Modo ULT de bajos profundos|Hasta 20 horas de batería|Resistencia al agua IPX4|Bluetooth y app Sound Connect|Iluminación ambiental LED"
+            data-description="Sony ULT TOWER 5 (SRS-ULT500) compacto pero con potencia demoledora. Úsalo en vertical, disfruta hasta 20 horas continuas y llévalo a la terraza gracias a su certificación IPX4.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante4.png" alt="Parlante Sony ULT Tower 5" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Sony</p>
+              <h3 class="product-card__name">Parlante Sony ULT Tower 5</h3>
+              <p class="product-card__spec">20 h batería · IPX4</p>
+              <p class="product-card__prices"><strong>S/ 1,899</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-05" data-category="audio" data-offer="true" data-price="1999" data-old-price="2499" data-stock="6"
+            data-dimensions="33.5 × 67 × 38.5 cm" data-colors="Negro:#151517" data-warranty="1 año de garantía JBL"
+            data-features="Show de luces LED sincronizadas|Ruedas y asa telescópica|Entradas de micrófono y guitarra|JBL Pro Sound|Auracast y Bluetooth"
+            data-description="Torre de fiesta JBL PartyBox con doble anillo luminoso y ruedas integradas. Sonido potente y luces rítmicas para encender la nochebuena en familia.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-20%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante5.png" alt="Parlante Torre JBL PartyBox" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">JBL</p>
+              <h3 class="product-card__name">Parlante Torre JBL PartyBox 320</h3>
+              <p class="product-card__spec">Luces LED · Con ruedas</p>
+              <p class="product-card__prices"><del>S/ 2,499</del><strong>S/ 1,999</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-06" data-category="audio" data-offer="false" data-price="599" data-stock="14"
+            data-dimensions="64 × 6.7 × 10.7 cm" data-colors="Negro:#1b1c1f" data-warranty="1 año de garantía Samsung"
+            data-features="Woofer integrado|Expansión de sonido envolvente|Un control remoto incluido|Conexión inalámbrica de TV por Bluetooth"
+            data-description="Barra de sonido Samsung compacta con woofer integrado para mejorar al instante el audio de tu televisor sin cables enredados. Incluye control remoto.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante6.png" alt="Barra de Sonido Samsung Bluetooth" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Samsung</p>
+              <h3 class="product-card__name">Barra de Sonido Samsung Bluetooth</h3>
+              <p class="product-card__spec">Woofer integrado · TV Bluetooth</p>
+              <p class="product-card__prices"><strong>S/ 599</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="aud-07" data-category="audio" data-offer="true" data-price="399" data-old-price="499" data-stock="22"
+            data-dimensions="17.8 × 6.8 × 7.2 cm" data-colors="Negro:#19191b" data-warranty="1 año de garantía JBL"
+            data-features="Sonido JBL Original Pro|Hasta 12 horas de reproducción|Resistente al agua y polvo IP67|PartyBoost|Bluetooth 5.1"
+            data-description="El clásico parlante portátil JBL Flip 6: compacto, resistente al agua y con graves sorprendentes. ¡El regalo navideño perfecto para cualquier edad!">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-20%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/parlante7.png" alt="Parlante Portátil JBL Flip 6" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">JBL</p>
+              <h3 class="product-card__name">Parlante Portátil JBL Flip 6</h3>
+              <p class="product-card__spec">IP67 · 12 h batería</p>
+              <p class="product-card__prices"><del>S/ 499</del><strong>S/ 399</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- COCINA (OLLAS) ---------- -->
+          <article class="product-card" data-id="coc-01" data-category="cocina" data-offer="false" data-price="349" data-stock="15"
+            data-dimensions="Ollas 24 cm / 18 cm · Sartén 24 cm · Cubiertos 24 pzas" data-colors="Negro grafito:#232426" data-warranty="1 año de garantía Tramontina"
+            data-features="Juego de ollas con antiadherente|Tapas de vidrio templado|Incluye set de cubiertos Tramontina Malibu 24 piezas|Asas antitérmicas"
+            data-description="Combo completo Tramontina: batería de ollas antiadherentes negras con sartén más juego de cubiertos Malibu de 24 piezas para 6 personas. Listo para estrenar en la cena navideña.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas1.png" alt="Combo Ollas y Cubiertos Tramontina" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Tramontina</p>
+              <h3 class="product-card__name">Combo Ollas + Cubiertos Tramontina 24 pzas</h3>
+              <p class="product-card__spec">Antiadherente · Incluye cubiertos</p>
+              <p class="product-card__prices"><strong>S/ 349</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="coc-02" data-category="cocina" data-offer="true" data-price="279" data-old-price="359" data-stock="18"
+            data-dimensions="Ollas 24 cm (5.2 L), 20 cm (3 L), 16 cm (1.8 L) · Sartén 24 cm" data-colors="Acero inoxidable:#d0d4d9" data-warranty="1 año de garantía Record"
+            data-features="Acero inoxidable de alta durabilidad|2 ollas + cacerola con mango + sartén|Tapas de acero con perillas ergonómicas|Apta para cocina a gas, eléctrica y vitrocerámica"
+            data-description="Juego de ollas Record de acero inoxidable brillante. Distribuye el calor de manera uniforme y resiste el uso diario por años. ¡Súper oferta navideña para renovar tu cocina!">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-22%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas2.png" alt="Juego de Ollas Record Acero Inoxidable" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Record</p>
+              <h3 class="product-card__name">Juego de Ollas Record Acero Inoxidable</h3>
+              <p class="product-card__spec">Acero inox · 9 piezas</p>
+              <p class="product-card__prices"><del>S/ 359</del><strong>S/ 279</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="coc-03" data-category="cocina" data-offer="false" data-price="389" data-stock="12"
+            data-dimensions="Ollas 24 cm (5.7 L) y 20 cm (3.4 L) · Cacerola 16 cm · Sartén 24 cm" data-colors="Acero pulido:#d9dde2" data-warranty="1 año de garantía Tramontina"
+            data-features="Acero inoxidable triple fondo|Incluye vaporera perforada|Tapas con salida de vapor|Asas de acero remachadas|Apta para inducción"
+            data-description="Batería Tramontina de acero inoxidable con triple fondo para cocinar más rápido y ahorrar gas o energía. Incluye accesorio vaporera ideal para verduras saludables.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas3.png" alt="Batería Tramontina Acero Inoxidable con Vaporera" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Tramontina</p>
+              <h3 class="product-card__name">Batería Tramontina Inox + Vaporera</h3>
+              <p class="product-card__spec">Triple fondo · Inducción</p>
+              <p class="product-card__prices"><strong>S/ 389</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="coc-04" data-category="cocina" data-offer="true" data-price="259" data-old-price="339" data-stock="16"
+            data-dimensions="Ollas 24 cm (4.8 L), 20 cm (3 L), 18 cm (2.1 L) · 2 sartenes + jarro" data-colors="Azul noche:#244162" data-warranty="6 meses de garantía Express Home"
+            data-features="Recubrimiento tipo piedra antiadherente|3 ollas con tapa de vidrio|2 sartenes + jarro hervidor|Incluye cesta vaporera metálica|Libre de PFOA"
+            data-description="Batería antiadherente en hermoso acabado azul noche moteado: nada se pega y se limpia en segundos. Incluye 3 ollas, 2 sartenes, jarro y cesta vaporera.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-23%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas4.png" alt="Batería Antiadherente Azul Noche 10 piezas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Home</p>
+              <h3 class="product-card__name">Batería Antiadherente Azul Noche 10 pzas</h3>
+              <p class="product-card__spec">Tipo piedra · Con vaporera</p>
+              <p class="product-card__prices"><del>S/ 339</del><strong>S/ 259</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="coc-05" data-category="cocina" data-offer="false" data-price="299" data-stock="10"
+            data-dimensions="Ollas 24 cm (4.5 L), 20 cm (2.8 L), 16 cm (1.5 L) · Sartén 24 cm" data-colors="Verde menta:#a9cfc3|Madera:#8f5a38" data-warranty="6 meses de garantía Express Home"
+            data-features="Recubrimiento cerámico antiadherente|Mangos y perillas ergonómicas efecto madera|Tapas de vidrio templado con escape de vapor|Apta para gas e inducción"
+            data-description="Elegante batería verde menta con detalles efecto madera que decora cualquier cocina moderna. Cocción uniforme sin necesidad de usar mucho aceite.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas5.png" alt="Batería Cerámica Verde Menta" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Home</p>
+              <h3 class="product-card__name">Batería Cerámica Verde Menta 7 pzas</h3>
+              <p class="product-card__spec">Cerámica · Asas efecto madera</p>
+              <p class="product-card__prices"><strong>S/ 299</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="coc-06" data-category="cocina" data-offer="false" data-price="229" data-stock="14"
+            data-dimensions="Olla 24 cm (5 L) · Cacerolas 18 y 16 cm · Sartén 24 cm" data-colors="Acero espejo:#cfd3d8" data-warranty="6 meses de garantía Express Home"
+            data-features="Acero inoxidable acabado espejo|Diseño bombé clásico|Tapas de vidrio templado|Asas y mangos aislantes de calor"
+            data-description="Clásico juego de ollas bombé en acero inoxidable pulido con tapas de vidrio para vigilar la cocción sin destapar. Resistente y fácil de lavar.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ollas6.png" alt="Juego de Ollas Acero Inox Bombé" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Home</p>
+              <h3 class="product-card__name">Juego de Ollas Acero Bombé 8 pzas</h3>
+              <p class="product-card__spec">Acero inox · Tapas de vidrio</p>
+              <p class="product-card__prices"><strong>S/ 229</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- VENTILADORES ---------- -->
+          <article class="product-card" data-id="ven-01" data-category="ventiladores" data-offer="false" data-price="169" data-stock="20"
+            data-dimensions="45 × 45 × 135 cm (modo pedestal)" data-colors="Negro / Gris:#2f3134" data-warranty="1 año de garantía Imaco"
+            data-features="Función 3 en 1: pedestal, pared y mesa|3 velocidades|Rejilla metálica de seguridad|Movimiento oscilante"
+            data-description="Ventilador versátil Imaco 3 en 1: ármalo de pie para la sala, sobre la mesa del escritorio o fijado en la pared. Práctico y potente para el verano que empieza.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ventilador1.png" alt="Ventilador Imaco 3 en 1" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Imaco</p>
+              <h3 class="product-card__name">Ventilador Imaco 3 en 1 Pedestal / Mesa / Pared</h3>
+              <p class="product-card__spec">3 en 1 · 3 velocidades</p>
+              <p class="product-card__prices"><strong>S/ 169</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ven-02" data-category="ventiladores" data-offer="true" data-price="239" data-old-price="299" data-stock="15"
+            data-dimensions="24 × 24 × 75 cm" data-colors="Negro:#1c1d20" data-warranty="1 año de garantía Taurus"
+            data-features="Control remoto incluido|3 modos de ventilación y 4 velocidades|Oscilación de 75°|Temporizador hasta 9 horas|Panel digital LED de 50 W"
+            data-description="Elegante ventilador de torre Taurus de 75 cm con display digital y control remoto. Silencioso, ocupa mínimo espacio y tiene temporizador de hasta 9 horas para dormir fresco.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-20%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ventiladora2.png" alt="Ventilador de Torre Taurus 75 cm" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Taurus</p>
+              <h3 class="product-card__name">Ventilador de Torre Taurus 75 cm</h3>
+              <p class="product-card__spec">50 W · Control remoto</p>
+              <p class="product-card__prices"><del>S/ 299</del><strong>S/ 239</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ven-03" data-category="ventiladores" data-offer="false" data-price="149" data-stock="18"
+            data-dimensions="45 × 45 × 132 cm" data-colors="Negro:#1a1b1e" data-warranty="1 año de garantía Imaco"
+            data-features="5 aspas aerodinámicas|Base circular estable|Altura regulable|3 velocidades + oscilación"
+            data-description="Ventilador de pedestal Imaco de 5 aspas para mayor caudal de aire con menos ruido. Base redonda estable y altura ajustable para toda la habitación.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ventilador3.png" alt="Ventilador de Pedestal Imaco 5 Aspas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Imaco</p>
+              <h3 class="product-card__name">Ventilador de Pedestal Imaco 5 Aspas</h3>
+              <p class="product-card__spec">5 aspas · Altura regulable</p>
+              <p class="product-card__prices"><strong>S/ 149</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ven-04" data-category="ventiladores" data-offer="true" data-price="99" data-old-price="129" data-stock="25"
+            data-dimensions="26 × 22 × 32 cm" data-colors="Blanco:#f1f3f5" data-warranty="1 año de garantía Imaco"
+            data-features="Diseño circulador compacto|Rejilla espiral direccional|Perilla de control frontal|Bajo consumo eléctrico"
+            data-description="Circulador de aire Imaco de mesa, silencioso y liviano para escritorio o velador. Mueve el aire en espiral para refrescar más rápido.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-23%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ventilador4.png" alt="Ventilador Circulador de Mesa Imaco" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Imaco</p>
+              <h3 class="product-card__name">Ventilador Circulador de Mesa Imaco</h3>
+              <p class="product-card__spec">Compacto · Silencioso</p>
+              <p class="product-card__prices"><del>S/ 129</del><strong>S/ 99</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="ven-05" data-category="ventiladores" data-offer="false" data-price="189" data-stock="12"
+            data-dimensions="48 × 46 × 138 cm (modo pedestal)" data-colors="Negro:#1f2124" data-warranty="1 año de garantía Turbo Pro"
+            data-features="18 pulgadas de diámetro|70 W de potencia|4 velocidades|6 aspas de alto flujo|3 en 1: pedestal, mesa y pared"
+            data-description="Ventilador 3 en 1 de 18 pulgadas y 70 W de potencia con 4 velocidades y 6 aspas para espacios amplios. Úsalo de pie, en mesa o colgado en pared.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/ventilador5.png" alt="Ventilador Turbo Pro 3 en 1 18 pulgadas" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Turbo Pro</p>
+              <h3 class="product-card__name">Ventilador Turbo Pro 3 en 1 18" 70 W</h3>
+              <p class="product-card__spec">18" · 70 W · 4 velocidades</p>
+              <p class="product-card__prices"><strong>S/ 189</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- ---------- R5 [Add]: CARRITOS Y VEHÍCULOS INFANTILES (COLECCIÓN EXPRESS AIRES DEL SUR) ---------- -->
+          <article class="product-card" data-id="car-13" data-category="carros" data-offer="true" data-price="1079" data-old-price="1246" data-stock="8"
+            data-dimensions="Código 3650070R · UTV 4x4 infantil (2 a 7 años)" data-colors="Rojo Turbo:#e11d48:assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-rojo-portada.webp|Azul Eléctrico:#2282fe:assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-azul-portada.webp|Blanco:#ffffff:assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-blanco-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|4 motores de 380 watts|Control remoto parental 2.4G|Puertas dobles que se abren|Suspensión en las 4 ruedas y ruedas EVA|Asiento de cuero, Bluetooth, USB y luces LED"
+            data-description="UTV Storm Breaker 12V con 4 motores de 380W, suspensión en las 4 ruedas, puertas abatibles, portaequipajes y control remoto 2.4G. El mejor regalo navideño para aventura asegurada.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-13%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/stormbreaker-3650070R/portada/stormbreaker-rojo-portada.webp" alt="Carrito eléctrico Storm Breaker 12V 4 motores Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Storm Breaker 12V · 4 Motores</h3>
+              <p class="product-card__spec">12V 7A · Control 2.4G · Cuero</p>
+              <p class="product-card__prices"><del>S/ 1,246</del><strong>S/ 1,079</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-16" data-category="carros" data-offer="true" data-price="1239" data-old-price="1475" data-stock="6"
+            data-dimensions="Código 3680021-2SR · Cuatrimoto ATV 12V (3 a 8 años)" data-colors="Verde Reptil:#15803d:assets/img/carros/raptorx1-3680021-2SR/portada/raptorx1-verde-portada.webp|Rosado:#f472b6:assets/img/carros/raptorx1-3680021-2SR/portada/raptorx1-verde-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|2 motores de 550 watts|Control remoto 2.4G y acelerador de mano|4 ruedas de EVA con suspensión|Asiento de cuero y acabado water transfer|Bluetooth, USB, MP3 y poste de bandera con luz"
+            data-description="Imponente cuatrimoto Raptor X1 con acabado camuflado water transfer, 2 potentes motores de 550W, asiento de cuero, suspensión completa y control parental 2.4G.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-16%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/raptorx1-3680021-2SR/portada/raptorx1-verde-portada.webp" alt="Cuatrimoto eléctrica Raptor X1 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Raptor X1 ATV · 2 Motores 550W</h3>
+              <p class="product-card__spec">12V 7A · Suspensión · Cuero</p>
+              <p class="product-card__prices"><del>S/ 1,475</del><strong>S/ 1,239</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-15" data-category="carros" data-offer="false" data-price="1189" data-stock="5"
+            data-dimensions="Código 3930068-4R · Camioneta 24V (3 a 8 años)" data-colors="Rosa Pop:#ff6db6:assets/img/carros/valkyrie-3930068-4R/portada/valkyrie-rosa-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 24V 5 Amperios|2 motores de 550 watts|Control remoto parental 2.4G|4 ruedas EVA con suspensión|Botón de arranque, luces y música|Bluetooth, USB, MP3 y asiento de cuero"
+            data-description="Valkyrie 24V en tono Rosa Pop con gran potencia (2 motores de 550W), asiento de cuero, suspensión en las 4 ruedas de goma EVA y control remoto para padres.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/valkyrie-3930068-4R/portada/valkyrie-rosa-portada.webp" alt="Carrito eléctrico Valkyrie 24V Rosa Pop Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Valkyrie 24V · Rosa Pop</h3>
+              <p class="product-card__spec">24V 5A · 2 Motores 550W</p>
+              <p class="product-card__prices"><strong>S/ 1,189</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-14" data-category="carros" data-offer="false" data-price="1128" data-stock="6"
+            data-dimensions="Código 3400228-2R · UTV 24V (3 a 8 años)" data-colors="Verde Lima:#75cd39:assets/img/carros/titanforceutv-3400228-2R/portada/titanforceutv-verde-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 24V 5 Amperios|2 motores de 550 watts|Control remoto parental 2.4G|4 ruedas EVA con suspensión|Velocidad alta y baja + pantalla de batería|Bluetooth, USB, MP3 y asiento de cuero"
+            data-description="Titan Force UTV 24V todo terreno: batería de 24V, 2 motores de 550W, asiento de cuero, pantalla digital de batería, Bluetooth y control remoto 2.4G.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/titanforceutv-3400228-2R/portada/titanforceutv-verde-portada.webp" alt="Carrito eléctrico Titan Force UTV 24V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Titan Force UTV 24V</h3>
+              <p class="product-card__spec">24V 5A · Control 2.4G · Cuero</p>
+              <p class="product-card__prices"><strong>S/ 1,128</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-12" data-category="carros" data-offer="true" data-price="869" data-old-price="943" data-stock="9"
+            data-dimensions="Código 3590072-2AR · Vehículo 12V (2 a 6 años)" data-colors="Azul Medianoche:#17196a:assets/img/carros/ironkaiser-3590072-2AR/portada/ironkaiser-azul-portada.webp|Rojo Turbo:#dc2626:assets/img/carros/ironkaiser-3590072-2AR/portada/ironkaiser-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|2 motores de 540 watts|Control remoto parental 2.4G|Rueda trasera con suspensión y ruedas EVA|Conectividad Bluetooth y puerto USB|Marcha adelante y atrás, luces y música"
+            data-description="Iron Kaiser 12V con doble motor de 540W, ruedas de goma EVA, suspensión trasera, Bluetooth y control remoto 2.4G. Diversión segura para Navidad.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-8%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/ironkaiser-3590072-2AR/portada/ironkaiser-azul-portada.webp" alt="Carrito eléctrico Iron Kaiser 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Iron Kaiser 12V · 2 Motores 540W</h3>
+              <p class="product-card__spec">12V 7A · Bluetooth · EVA</p>
+              <p class="product-card__prices"><del>S/ 943</del><strong>S/ 869</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-11" data-category="carros" data-offer="true" data-price="579" data-old-price="648" data-stock="11"
+            data-dimensions="Código 3650100-2R · Auto 12V (1 a 5 años)" data-colors="Azul Eléctrico:#2282fe:assets/img/carros/orioncross12v-3650100-2R/portada/orioncross12v-azul-portada.webp|Blanco:#ffffff:assets/img/carros/orioncross12v-3650100-2R/portada/orioncross12v-blanco-portada.webp|Rojo:#dc2626:assets/img/carros/orioncross12v-3650100-2R/portada/orioncross12v-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|2 motores de 380 watts|Control remoto 2.4G y función de balanceo|Dos puertas que se abren|Asiento de cuero y ruedas EVA|Bluetooth, USB, MP3, luces LED y control de volumen"
+            data-description="Orion Cross 12V con función de balanceo, dos puertas abatibles, asiento de cuero, ruedas de goma EVA, pantalla de batería y control remoto parental 2.4G.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-11%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/orioncross12v-3650100-2R/portada/orioncross12v-azul-portada.webp" alt="Carrito eléctrico Orion Cross 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Orion Cross 12V · Asiento Cuero</h3>
+              <p class="product-card__spec">12V 7A · Balanceo · 2.4G</p>
+              <p class="product-card__prices"><del>S/ 648</del><strong>S/ 579</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-10" data-category="carros" data-offer="false" data-price="448" data-stock="10"
+            data-dimensions="Código 3760002-2B · Moto eléctrica 12V (2 a 6 años)" data-colors="Rosa Nebulosa:#f05d7f:assets/img/carros/galaxyring-3760002-2B/portada/galaxyring-rosa-portada.webp|Azul Cósmico:#4f95f0:assets/img/carros/galaxyring-3760002-2B/portada/galaxyring-azul-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|2 motores de 380 watts|Arranque con botón y visor de batería|Volante con iluminación|Conexión USB, tarjeta SD y MP3|Luces y música integrada"
+            data-description="Galaxy Ring 12V con volante iluminado, arranque con botón, 2 motores de 380W y conectividad USB/SD/MP3 para que disfruten su música favorita.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/galaxyring-3760002-2B/portada/galaxyring-rosa-portada.webp" alt="Vehículo eléctrico Galaxy Ring 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Galaxy Ring 12V · 2 Motores</h3>
+              <p class="product-card__spec">12V 7A · Volante LED · USB/SD</p>
+              <p class="product-card__prices"><strong>S/ 448</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-09" data-category="carros" data-offer="true" data-price="429" data-old-price="516" data-stock="12"
+            data-dimensions="Código 2260003-2 · Moto deportiva 12V (2 a 6 años)" data-colors="Azul Medianoche:#17196a:assets/img/carros/velocity550-2260003-2/portada/velocity550-azul-portada.webp|Rojo Turbo:#dc2626:assets/img/carros/velocity550-2260003-2/portada/velocity550-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|Motor de 550 watts|Arranque con botón|Luces y música integrada|Conexión USB para MP3|Marcha adelante y atrás"
+            data-description="Velocity 550 con motor de 550W, batería de 12V 7A, arranque por botón y puerto USB. Un regalo deportivo con 17% de descuento por Navidad.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-17%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/velocity550-2260003-2/portada/velocity550-azul-portada.webp" alt="Moto eléctrica Velocity 550 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Velocity 550 · Motor 550W</h3>
+              <p class="product-card__spec">12V 7A · Arranque botón · USB</p>
+              <p class="product-card__prices"><del>S/ 516</del><strong>S/ 429</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-08" data-category="carros" data-offer="false" data-price="345" data-stock="14"
+            data-dimensions="Código 3970023-3 · Cuatrimoto 12V (2 a 5 años)" data-colors="Gris Ciclón:#67757f:assets/img/carros/vortex380-3970023-3/portada/vortex380-plomo-portada.webp|Rojo Cereza:#dc2626:assets/img/carros/vortex380-3970023-3/portada/vortex380-rojo-portada.webp|Verde Mantis:#a4cd2e:assets/img/carros/vortex380-3970023-3/portada/vortex380-verde-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 4.5 Amperios|2 motores de 380 watts|Luces y música + educación temprana|Marcha adelante y atrás|Ruedas de EVA (goma espumada)|Asiento de plástico ergonómico"
+            data-description="Vortex 380 de 12V con doble motor de 380W, ruedas silenciosas de EVA y sistema de educación temprana integrado. Disponible en 3 colores.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/vortex380-3970023-3/portada/vortex380-plomo-portada.webp" alt="Cuatrimoto Vortex 380 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Vortex 380 · 2 Motores 12V</h3>
+              <p class="product-card__spec">12V 4.5A · Ruedas EVA</p>
+              <p class="product-card__prices"><strong>S/ 345</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-07" data-category="carros" data-offer="false" data-price="335" data-stock="13"
+            data-dimensions="Código 3450010C · Moto 12V (2 a 5 años)" data-colors="Blanco:#ffffff:assets/img/carros/streetcorsa-3450010C/portada/streetcorsa-blanco-portada.webp|Rojo Turbo:#dc2626:assets/img/carros/streetcorsa-3450010C/portada/streetcorsa-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 12V 7 Amperios|Motor de 380 watts|Luces y música integrada|Conexión MP3|Asiento y ruedas resistentes"
+            data-description="Street Corsa 12V con batería de 7 amperios, luces, música y conexión MP3. Estilo ágil y moderno disponible en Blanco y Rojo Turbo.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/streetcorsa-3450010C/portada/streetcorsa-blanco-portada.webp" alt="Moto eléctrica Street Corsa 12V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Street Corsa 12V</h3>
+              <p class="product-card__spec">12V 7A · Motor 380W · MP3</p>
+              <p class="product-card__prices"><strong>S/ 335</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-06" data-category="carros" data-offer="false" data-price="330" data-stock="15"
+            data-dimensions="Código 3010587-3 · Cuatrimoto doble batería (2 a 5 años)" data-colors="Azul Blindado:#586780:assets/img/carros/scorpion-3010587-3/portada/scorpion-azul-portada.webp|Gris Plateado:#c1c2c9:assets/img/carros/scorpion-3010587-3/portada/scorpion-plomo-portada.webp|Rojo Turbo:#dc2626:assets/img/carros/scorpion-3010587-3/portada/scorpion-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="2 baterías de 6V 4 Amperios cada una|2 motores de 380 watts|Luces, música y educación temprana|Marcha adelante y atrás|Conexión MP3 y USB|Ruedas de EVA (goma espumada)"
+            data-description="Scorpion con doble batería 6V y doble motor de 380W, ruedas de goma EVA y conexión USB/MP3. Estable, resistente y listo para regalar.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/scorpion-3010587-3/portada/scorpion-azul-portada.webp" alt="Vehículo eléctrico Scorpion doble motor Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Scorpion · Doble Batería y Motor</h3>
+              <p class="product-card__spec">2×6V · 2 Motores · Ruedas EVA</p>
+              <p class="product-card__prices"><strong>S/ 330</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-05" data-category="carros" data-offer="false" data-price="319" data-stock="14"
+            data-dimensions="Código 3970014B · Cuatrimoto 6V Dual (1 a 4 años)" data-colors="Azul:#2563eb:assets/img/carros/terravoltdual-3970014B/portada/terravoltdual-azul-portada.webp|Rojo:#dc2626:assets/img/carros/terravoltdual-3970014B/portada/terravoltdual-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 6V 4 Amperios|2 motores de 380 watts|Faro delantero y música integrada|Educación temprana|Marcha adelante y atrás|Ruedas de EVA (goma espumada)"
+            data-description="Terra Volt Dual de 6V con 2 motores de 380W, faro delantero, música, educación temprana y ruedas EVA. Ideal para los más pequeños.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/terravoltdual-3970014B/portada/terravoltdual-azul-portada.webp" alt="Cuatrimoto Terra Volt Dual 6V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Terra Volt Dual · 2 Motores</h3>
+              <p class="product-card__spec">6V 4A · Faro LED · EVA</p>
+              <p class="product-card__prices"><strong>S/ 319</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-04" data-category="carros" data-offer="false" data-price="289" data-stock="16"
+            data-dimensions="Código 3970014A · Cuatrimoto 6V Mono (1 a 4 años)" data-colors="Rojo:#dc2626:assets/img/carros/terravoltmono-3970014A/portada/terravoltmono-rojo-portada.webp|Azul:#2563eb:assets/img/carros/terravoltmono-3970014A/portada/terravoltmono-azul-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Batería de 6V 4 Amperios|1 motor de 380 watts|Faro delantero y música integrada|Educación temprana|Marcha adelante y atrás|Ruedas de EVA (goma espumada)"
+            data-description="Terra Volt Mono de 6V con motor de 380W, ruedas silenciosas de EVA, faro frontal y canciones educativas. Excelente primer vehículo eléctrico.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/terravoltmono-3970014A/portada/terravoltmono-rojo-portada.webp" alt="Cuatrimoto Terra Volt Mono 6V Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Terra Volt Mono 6V</h3>
+              <p class="product-card__spec">6V 4A · 1 Motor 380W · EVA</p>
+              <p class="product-card__prices"><strong>S/ 289</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-03" data-category="carros" data-offer="true" data-price="149" data-old-price="158" data-stock="20"
+            data-dimensions="Código 2410001-5P · Carrito giratorio infantil" data-colors="Azul Denim:#93b0d5:assets/img/carros/swingtwist-2410001-5P/portada/swingtwist-azul-portada.webp|Crema Vainilla:#fef9ed:assets/img/carros/swingtwist-2410001-5P/portada/swingtwist-blanco-portada.webp|Rojo Cereza:#c53443:assets/img/carros/swingtwist-2410001-5P/portada/swingtwist-rojo-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Ruedas con luces intermitentes|Música integrada|Diseño ergonómico y estable|Ideal para interiores y exteriores"
+            data-description="Swing Twist con ruedas de luces intermitentes y música integrada. Divertido, seguro y disponible en Azul Denim, Crema Vainilla y Rojo Cereza.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-6%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/swingtwist-2410001-5P/portada/swingtwist-azul-portada.webp" alt="Carrito infantil Swing Twist con luces Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Swing Twist · Luces y Música</h3>
+              <p class="product-card__spec">Ruedas LED · Música integrada</p>
+              <p class="product-card__prices"><del>S/ 158</del><strong>S/ 149</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-02" data-category="carros" data-offer="false" data-price="144" data-stock="18"
+            data-dimensions="Código 3720775-5P · Triciclo / vehículo infantil" data-colors="Menta Glacial:#9efdf4:assets/img/carros/firefly3-3720775-5P/portada/firefly3-azul-portada.webp|Rojo Turbo:#dc2626:assets/img/carros/firefly3-3720775-5P/portada/firefly3-rojo-portada.webp|Lima Ácido:#b6ef73:assets/img/carros/firefly3-3720775-5P/portada/firefly3-verde-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Luces y música integrada|Rueda delantera de 10 pulgadas y trasera de 8 pulgadas|Ruedas de EVA (goma espumada)|Ruedas traseras con iluminación"
+            data-description="Firefly 3 con ruedas de goma EVA, iluminación trasera, luces frontales y música. Liviano, resistente y súper divertido.">
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/firefly3-3720775-5P/portada/firefly3-azul-portada.webp" alt="Vehículo infantil Firefly 3 con ruedas iluminadas Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Firefly 3 · Ruedas Iluminadas</h3>
+              <p class="product-card__spec">Ruedas EVA 10"/8" · Luces LED</p>
+              <p class="product-card__prices"><strong>S/ 144</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="car-01" data-category="carros" data-offer="true" data-price="139" data-old-price="166" data-stock="22"
+            data-dimensions="Código 2290018-5P · Triciclo / vehículo infantil" data-colors="Aqua:#8dd3db:assets/img/carros/chromestar-2290018-5P/portada/chromestar-azul-portada.webp|Rojo:#dc2626:assets/img/carros/chromestar-2290018-5P/portada/chromestar-rojo-portada.webp|Verde Oliva:#a6ae89:assets/img/carros/chromestar-2290018-5P/portada/chromestar-verde-portada.webp" data-warranty="Garantía directa en tienda · Express Aires del Sur"
+            data-features="Luces y música integrada|Rueda delantera de 10 pulgadas|Rueda trasera de 8 pulgadas|Ruedas de EVA (goma espumada)"
+            data-description="Chrome Star con ruedas suaves de EVA de 10 y 8 pulgadas, luces y música integrada. Regalo navideño económico con 16% de descuento.">
+            <span class="product-card__ribbon">Oferta navideña</span><span class="product-card__badge">-16%</span>
+            <button class="product-card__media" type="button" data-action="open-detail" aria-label="Ver detalle"><img src="assets/img/carros/chromestar-2290018-5P/portada/chromestar-azul-portada.webp" alt="Vehículo infantil Chrome Star ruedas EVA Arequipa" width="240" height="196" loading="lazy" decoding="async"></button>
+            <div class="product-card__body">
+              <p class="product-card__brand">Express Kids</p>
+              <h3 class="product-card__name">Chrome Star · Ruedas EVA</h3>
+              <p class="product-card__spec">10"/8" EVA · Luces y música</p>
+              <p class="product-card__prices"><del>S/ 166</del><strong>S/ 139</strong></p>
+              <div class="product-card__actions">
+                <button class="btn-bell" type="button" data-action="add-to-cart"><span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span><span>Agregar</span></button>
+                <button class="link-btn" type="button" data-action="open-detail">Ver detalle</button>
+              </div>
+            </div>
+          </article>
+
+        </div><!-- /#catalog-grid -->
+
+        <!-- R1.2 [Add]: Mensaje cuando no hay resultados -->
+        <div class="empty-state" id="catalog-empty" hidden>
+          <p>No encontramos productos con esos filtros.</p>
+          <button class="btn btn--primary" type="button" data-action="reset-filters">Ver todos los productos</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         R1.7 [Add]: VISTA NOSOTROS
+         =================================================================== -->
+    <section class="view" data-view="nosotros" aria-labelledby="nosotros-title" hidden>
+      <div class="page-hero page-hero--blue">
+        <div class="container">
+          <p class="page-hero__kicker festive">Sobre nosotros</p>
+          <!-- R4 [Update]: H2 para mantener un único H1 semántico -->
+          <h2 class="page-hero__title" id="nosotros-title">Express Aires del Sur</h2>
+          <p class="page-hero__lead">Llevamos tecnología original, garantía real y atención cercana a cada hogar.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="about-grid">
+          <div class="about-card reveal">
+            <h2>¿Quiénes somos?</h2>
+            <!-- R2 [Update]: Se detalla que son 7 tiendas con distintos artículos en venta y domicilio fiscal -->
+            <p>En <strong>Express Aires del Sur</strong> contamos con <strong>7 tiendas en total</strong> con distintos artículos en venta para equipar tu hogar: electrodomésticos y tecnología de marcas líderes como LG, Samsung, Indurama, Mabe, Sony, JBL, TCL, Hyundai, Tramontina, Record, Imaco y Taurus.</p>
+            <p>Desde nuestra sede principal en el <strong>C.C. Siglo XX, Stand 1051-1052 (Plataforma Comercial Siglo XX · Avelino, José Luis Bustamante y Rivero, Arequipa)</strong> te asesoramos directamente por WhatsApp todos los días de 9:00 a.m. a 8:00 p.m. para que compres seguro y al mejor precio.</p>
+            <div class="about-stats">
+              <div><strong>7</strong><span>Tiendas con variedad</span></div>
+              <div><strong data-stat="total">38</strong><span>Productos en web</span></div>
+              <div><strong data-stat="offers">17</strong><span>Ofertas navideñas</span></div>
+              <div><strong>100%</strong><span>Garantía de fábrica</span></div>
+            </div>
+          </div>
+          <div class="about-visual reveal">
+            <img src="assets/img/logo_express.png" alt="Logo Express Aires del Sur Arequipa" width="280" height="96" loading="lazy" decoding="async">
+            <p class="about-visual__tag festive">¡Tu hogar listo para celebrar!</p>
+          </div>
+        </div>
+
+        <div class="values-grid">
+          <article class="value-card reveal">
+            <svg aria-hidden="true"><use href="#i-shield"/></svg>
+            <h3>Productos 100% originales</h3>
+            <p>Equipos nuevos en caja sellada con garantía oficial de cada marca.</p>
+          </article>
+          <article class="value-card reveal">
+            <svg aria-hidden="true"><use href="#i-chat"/></svg>
+            <h3>Trato directo por WhatsApp</h3>
+            <p>Sin robots ni formularios largos: conversas con un asesor al 996 006 144.</p>
+          </article>
+          <article class="value-card reveal">
+            <svg aria-hidden="true"><use href="#i-truck"/></svg>
+            <h3>Envíos coordinados</h3>
+            <p>Programamos la entrega o el recojo en tienda en el horario que mejor te acomode.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         R1.7 [Add]: VISTA CONTÁCTANOS
+         =================================================================== -->
+    <section class="view" data-view="contactanos" aria-labelledby="contacto-title" hidden>
+      <div class="page-hero page-hero--red">
+        <div class="container">
+          <p class="page-hero__kicker festive">Estamos para ayudarte</p>
+          <!-- R4 [Update]: H2 para mantener un único H1 semántico -->
+          <h2 class="page-hero__title" id="contacto-title">Contáctanos</h2>
+          <p class="page-hero__lead">¿Dudas sobre medidas, stock o entrega? Escríbenos directo al WhatsApp 996 006 144.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <h2>Canales de atención</h2>
+            <!-- R2 [Update]: Ubicación exacta, horario todos los días 9 am - 8 pm y TikTok junto a WhatsApp -->
+            <ul class="contact-list">
+              <li>
+                <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                <div><strong>WhatsApp Ventas</strong><a href="https://wa.me/51996006144" target="_blank" rel="noopener">+51 996 006 144</a></div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+                <div><strong>TikTok Oficial</strong><a href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener">@expressairesdelsur</a></div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-clock"/></svg>
+                <div><strong>Horario de atención</strong><span>Todos los días (Lunes a Domingo): 9:00 a.m. – 8:00 p.m.</span></div>
+              </li>
+              <li>
+                <svg aria-hidden="true"><use href="#i-pin"/></svg>
+                <div><strong>Domicilio Fiscal</strong><span>C.C. Siglo XX, Stand 1051-1052 (Plataforma Comercial Siglo XX · Avelino), J.L.B. y Rivero, Arequipa</span></div>
+              </li>
+            </ul>
+            <div class="social-actions">
+              <a class="btn btn--whatsapp btn--lg" href="https://wa.me/51996006144?text=Hola%20Express%20Aires%20del%20Sur%2C%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20ofertas%20navide%C3%B1as." target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                WhatsApp
+              </a>
+              <a class="btn btn--tiktok btn--lg" href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+                TikTok
+              </a>
+            </div>
+          </div>
+
+          <!-- R1.7 [Add]: Formulario que redirige a WhatsApp con los datos -->
+          <form class="contact-form reveal" id="contact-form">
+            <h2>Envíanos tu consulta</h2>
+            <label class="field">
+              <span>Tu nombre</span>
+              <input type="text" name="name" required placeholder="Ej. María Gómez">
+            </label>
+            <label class="field">
+              <span>Teléfono / WhatsApp (opcional)</span>
+              <input type="tel" name="phone" placeholder="Ej. 987 654 321">
+            </label>
+            <label class="field">
+              <span>Categoría de interés</span>
+              <select name="topic">
+                <option value="Consulta general">Consulta general</option>
+                <option value="Lavadoras">Lavadoras</option>
+                <option value="Refrigeradoras">Refrigeradoras</option>
+                <option value="Televisores">Televisores</option>
+                <option value="Audio y parlantes">Audio y parlantes</option>
+                <option value="Cocina / Ollas">Cocina / Ollas</option>
+                <option value="Ventiladores">Ventiladores</option>
+                <option value="Carritos a batería">Carritos a batería</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Mensaje</span>
+              <textarea name="message" rows="4" required placeholder="Cuéntanos qué producto buscas o qué duda tienes..."></textarea>
+            </label>
+            <button class="btn btn--gold btn--lg" type="submit">
+              <span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span>
+              Enviar consulta por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         R1.7 [Add]: VISTA UBICACIÓN
+         =================================================================== -->
+    <section class="view" data-view="ubicacion" aria-labelledby="ubicacion-title" hidden>
+      <div class="page-hero page-hero--green">
+        <div class="container">
+          <p class="page-hero__kicker festive">Visítanos</p>
+          <!-- R4 [Update]: H2 para mantener un único H1 semántico -->
+          <h2 class="page-hero__title" id="ubicacion-title">Nuestra Ubicación</h2>
+          <p class="page-hero__lead">Encuéntranos en Arequipa o coordina la entrega directamente a tu puerta.</p>
+        </div>
+      </div>
+
+      <div class="container section">
+        <!-- R2 [Update] / R3 [Update]: Dirección desambiguada a Plataforma Comercial Siglo XX (Avelino) y mapa con coordenadas exactas -->
+        <div class="location-grid">
+          <div class="location-card reveal">
+            <h2>Sede Principal · Plataforma Comercial del Avelino</h2>
+            <p class="location-card__addr"><svg aria-hidden="true"><use href="#i-pin"/></svg> <span>C.C. Siglo XX, Stand 1051-1052 (Plataforma Comercial Siglo XX · Avelino), José Luis Bustamante y Rivero, Arequipa</span></p>
+            <p>Contamos con <strong>7 tiendas</strong> con distintos artículos en venta para tu hogar en la zona del Avelino. Visítanos para ver televisores, refrigeradoras, lavadoras, parlantes, ollas y ventiladores en exhibición o consúltanos antes por WhatsApp.</p>
+            <ul class="location-hours">
+              <li><strong>Atención</strong><span>Todos los días: 9:00 a.m. – 8:00 p.m.</span></li>
+              <li><strong>WhatsApp</strong><span>996 006 144</span></li>
+              <li><strong>TikTok</strong><span>@expressairesdelsur</span></li>
+            </ul>
+            <div class="social-actions">
+              <a class="btn btn--whatsapp" href="https://wa.me/51996006144?text=Hola%2C%20quisiera%20consultar%20por%20los%20productos%20en%20el%20C.C.%20Siglo%20XX%20Stand%201051-1052%20(Avelino)." target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+                WhatsApp 996 006 144
+              </a>
+              <a class="btn btn--tiktok" href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+                TikTok @expressairesdelsur
+              </a>
+              <a class="btn btn--primary" href="https://www.google.com/maps/search/?api=1&query=-16.42622,-71.53770" target="_blank" rel="noopener">
+                <svg aria-hidden="true" width="18" height="18"><use href="#i-pin"/></svg>
+                Abrir en Google Maps
+              </a>
+            </div>
+          </div>
+          <div class="map-frame reveal">
+            <!-- R3 [Update]: Coordenadas exactas de C.C. Siglo XX en la Plataforma Comercial Andrés Avelino Cáceres (evita confusión con Calle Siglo XX del Cercado) -->
+            <iframe title="Mapa de ubicación C.C. Siglo XX Stand 1051-1052, Plataforma Comercial Avelino, Arequipa" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+              src="https://www.google.com/maps?q=-16.42622,-71.53770&z=17&output=embed"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       R1.1 [Add]: PIE DE PÁGINA
+       =================================================================== -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/img/logo2_express.png" alt="Express Aires del Sur" width="170" height="58" loading="lazy">
+        <p>Tecnología para el hogar con garantía real y precios especiales por fiestas navideñas.</p>
+      </div>
+      <div>
+        <h3>Secciones</h3>
+        <ul class="footer__links">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#ofertas">Ofertas Navideñas</a></li>
+          <li><a href="#catalogo">Catálogo Completo</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#contactanos">Contáctanos</a></li>
+          <li><a href="#ubicacion">Ubicación</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>WhatsApp y TikTok</h3>
+        <!-- R2 [Update]: TikTok colocado al costado de WhatsApp + domicilio fiscal -->
+        <div class="footer__socials">
+          <a class="footer__wa" href="https://wa.me/51996006144" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            <span>996 006 144</span>
+          </a>
+          <a class="footer__tiktok" href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+            <span>@expressairesdelsur</span>
+          </a>
+        </div>
+        <p class="footer__note">C.C. Siglo XX Stand 1051-1052 (Plataforma Comercial Siglo XX · Avelino), J.L.B. y Rivero, Arequipa · Todos los días 9:00 a.m. – 8:00 p.m.</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Express Aires del Sur · ¡Felices Fiestas!</p>
+    </div>
+  </footer>
+
+  <!-- ===================================================================
+       R1.4 [Add]: MODAL DE DETALLE DE PRODUCTO (<dialog>)
+       Al hacer clic en cualquier imagen sale la descripción general a un costado.
+       =================================================================== -->
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="detail-name">
+    <button class="detail-dialog__close" type="button" data-action="close-detail" aria-label="Cerrar detalle">
+      <svg aria-hidden="true"><use href="#i-close"/></svg>
+    </button>
+    <div class="detail-dialog__layout">
+      <div class="detail-dialog__media">
+        <span class="detail-dialog__badge" id="detail-badge" hidden></span>
+        <img id="detail-img" src="" alt="">
+      </div>
+      <div class="detail-dialog__info">
+        <p class="detail-dialog__brand" id="detail-brand"></p>
+        <h2 class="detail-dialog__name" id="detail-name"></h2>
+        <p class="detail-dialog__spec" id="detail-spec"></p>
+
+        <div class="detail-dialog__pricing">
+          <del id="detail-old-price" hidden></del>
+          <strong id="detail-price"></strong>
+          <span class="detail-dialog__save" id="detail-save" hidden></span>
+        </div>
+
+        <p class="detail-dialog__stock" id="detail-stock"></p>
+        <p class="detail-dialog__desc" id="detail-desc"></p>
+
+        <dl class="detail-specs">
+          <div><dt>Dimensiones</dt><dd id="detail-dimensions"></dd></div>
+          <div><dt>Colores disponibles</dt><dd id="detail-colors" class="color-list"></dd></div>
+          <div><dt>Garantía</dt><dd id="detail-warranty"></dd></div>
+        </dl>
+
+        <div class="detail-features">
+          <h3>Características destacadas</h3>
+          <ul id="detail-features"></ul>
+        </div>
+
+        <div class="detail-dialog__cta">
+          <button class="btn-bell btn-bell--lg" type="button" id="detail-add">
+            <span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span>
+            <span>Agregar al carrito</span>
+          </button>
+          <a class="btn btn--whatsapp" id="detail-wa" href="https://wa.me/51996006144" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+            Consultar ahora
+          </a>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- ===================================================================
+       R1.5 [Add]: CARRITO LATERAL (Drawer) + TEMPLATES
+       =================================================================== -->
+  <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" aria-label="Carrito de compras" aria-hidden="true">
+    <header class="cart-drawer__head">
+      <h2>Tu carrito navideño <span class="cart-drawer__badge" data-cart-count>0</span></h2>
+      <button class="icon-btn icon-btn--dark" type="button" data-action="close-cart" aria-label="Cerrar carrito">
+        <svg aria-hidden="true"><use href="#i-close"/></svg>
+      </button>
+    </header>
+
+    <div class="cart-drawer__body">
+      <p class="cart-empty" id="cart-empty">Tu carrito está vacío. Agrega productos del catálogo o de las ofertas navideñas para pedir información por WhatsApp.</p>
+      <ul class="cart-list" id="cart-list"></ul>
+    </div>
+
+    <footer class="cart-drawer__foot" id="cart-foot" hidden>
+      <div class="cart-total"><span>Total referencial</span><strong id="cart-total">S/ 0</strong></div>
+      <p class="cart-note">Sin pasarela de pago: al continuar se abrirá WhatsApp (<strong>996 006 144</strong>) con el detalle de tus productos.</p>
+      <button class="btn btn--whatsapp btn--lg btn--full" type="button" data-action="checkout-wa">
+        <span class="bells" aria-hidden="true"><svg class="bell bell--l"><use href="#i-jingle"/></svg><svg class="bell bell--r"><use href="#i-jingle"/></svg></span>
+        <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+        Pedir por WhatsApp
+      </button>
+      <button class="link-btn link-btn--muted" type="button" data-action="clear-cart">Vaciar carrito</button>
+    </footer>
+  </aside>
+
+  <!-- R1.5 [Add]: Templates HTML puros para clonar desde JS sin strings HTML -->
+  <template id="cart-item-tpl">
+    <li class="cart-item">
+      <img class="cart-item__img" src="" alt="">
+      <div class="cart-item__info">
+        <p class="cart-item__name"></p>
+        <p class="cart-item__price"></p>
+        <div class="qty">
+          <button type="button" data-action="qty-dec" aria-label="Disminuir cantidad">−</button>
+          <span class="qty__val">1</span>
+          <button type="button" data-action="qty-inc" aria-label="Aumentar cantidad">+</button>
+        </div>
+      </div>
+      <button class="cart-item__del" type="button" data-action="qty-del" aria-label="Quitar del carrito">
+        <svg aria-hidden="true"><use href="#i-trash"/></svg>
+      </button>
+    </li>
+  </template>
+
+  <template id="color-swatch-tpl">
+    <span class="color-chip"><i class="color-chip__dot"></i><span class="color-chip__label"></span></span>
+  </template>
+
+  <template id="feature-item-tpl">
+    <li><svg aria-hidden="true"><use href="#i-check"/></svg><span></span></li>
+  </template>
+
+  <!-- R1.8 [Add]: Toast de confirmación -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- R1.5 [Add] / R2 [Update]: Botones flotantes de TikTok y WhatsApp lado a lado -->
+  <div class="social-float" aria-label="Canales directos">
+    <a class="tiktok-float" href="https://www.tiktok.com/@expressairesdelsur/video/7566426729774992658" target="_blank" rel="noopener" aria-label="Ver TikTok @expressairesdelsur">
+      <svg aria-hidden="true"><use href="#i-tiktok"/></svg>
+      <span>TikTok</span>
+    </a>
+    <a class="wa-float" href="https://wa.me/51996006144?text=Hola%20Express%20Aires%20del%20Sur%2C%20quiero%20consultar%20por%20sus%20productos." target="_blank" rel="noopener" aria-label="Chatear por WhatsApp 996 006 144">
+      <svg aria-hidden="true"><use href="#i-whatsapp"/></svg>
+      <span>WhatsApp 996 006 144</span>
+    </a>
+  </div>
+
+  <!-- R1 [Add]: Único script de lógica -->
+  <script src="js/app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,2615 @@
+/* ==========================================================================
+   R1 [Add]: Hoja de estilos principal — Express Aires del Sur · Navidad
+   Diseño amigable de ventas (Poppins) + acentos festivos (Mountains of Christmas)
+   ========================================================================== */
+
+:root {
+  /* R1.8 [Add] / R4 [Update]: Paleta Formal-Navideña (burdeos reservado a acentos festivos, retail sobrio en productos) */
+  --navy: #0b1d3a;
+  --navy-mid: #16325c;
+  --ink: #0f172a;
+  --blue: #0e6fd8;
+  --red: #9b1c2c;
+  --red-dark: #781421;
+  --green: #14532d;
+  --green-bright: #1c6a3b;
+  --emerald: #047857;
+  --emerald-soft: #ecfdf5;
+  --emerald-border: #a7f3d0;
+  --gold: #f4c542;
+  --gold-deep: #d99b16;
+  --wa: #16a34a;
+  --wa-dark: #15803d;
+
+  --bg: #f8fafc;
+  --surface: #ffffff;
+  --surface-soft: #f1f5f9;
+  --text: #0f172a;
+  --muted: #475569;
+  --border: #e2e8f0;
+
+  --shadow-sm: 0 4px 14px rgba(11, 29, 58, 0.06);
+  --shadow-md: 0 12px 30px rgba(11, 29, 58, 0.11);
+  --shadow-lg: 0 24px 54px rgba(11, 29, 58, 0.2);
+
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --font-sans: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-festive: "Mountains of Christmas", Georgia, serif;
+  --container: 1240px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.55;
+  color: var(--text);
+  background: var(--bg);
+  overflow-x: hidden;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: inherit;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}
+
+.section {
+  padding-block: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+/* R1.8 [Add]: Tipografía festiva reservada solo para acentos */
+.festive {
+  font-family: var(--font-festive);
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.festive--big {
+  font-size: 1.24em;
+  color: var(--gold);
+  text-shadow: 0 4px 16px rgba(244, 197, 66, 0.35);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+/* ==========================================================================
+   R1.6 [Add]: Canvas de nieve
+   ========================================================================== */
+.snow-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 60;
+  transition: opacity 0.35s ease;
+}
+
+.snow-canvas.is-off {
+  opacity: 0;
+}
+
+/* ==========================================================================
+   R1.1 [Add]: Topbar & Header con luces navideñas + gorro en el logo
+   ========================================================================== */
+.topbar {
+  background: linear-gradient(90deg, var(--red-dark), var(--red), var(--red-dark));
+  color: #fff;
+  padding: 0.45rem 1rem;
+  font-size: 0.875rem;
+  text-align: center;
+  position: relative;
+  z-index: 51;
+}
+
+.topbar__text {
+  margin: 0;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.4rem;
+}
+
+.topbar__icon {
+  width: 18px;
+  height: 18px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.topbar a {
+  color: var(--gold);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(11, 29, 58, 0.96);
+  backdrop-filter: blur(12px);
+  color: #fff;
+  box-shadow: 0 6px 24px rgba(8, 21, 44, 0.25);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 76px;
+}
+
+.brand {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+  padding-top: 6px;
+}
+
+.brand__logo {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+/* R1.6 [Add]: Gorro de Santa colocado sobre la esquina superior del logo */
+.brand__hat {
+  position: absolute;
+  top: -8px;
+  left: -10px;
+  width: 40px;
+  height: 34px;
+  transform: rotate(-10deg);
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.35));
+  pointer-events: none;
+  animation: hatBob 4s ease-in-out infinite;
+}
+
+@keyframes hatBob {
+  0%, 100% { transform: rotate(-10deg) translateY(0); }
+  50% { transform: rotate(-6deg) translateY(-2px); }
+}
+
+.nav__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.nav__link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.88);
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+}
+
+.nav__link:hover {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.nav__link.is-active {
+  background: #fff;
+  color: var(--navy);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+}
+
+/* R4 [Update]: Acento burdeos elegante para la pestaña Ofertas */
+.nav__link--hot:not(.is-active) {
+  background: linear-gradient(135deg, var(--red), var(--red-dark));
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(120, 20, 33, 0.35);
+}
+
+.nav__link--hot::after {
+  content: "★";
+  font-size: 0.72rem;
+  color: var(--gold);
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease, opacity 0.2s ease;
+}
+
+.icon-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.18);
+  transform: translateY(-1px);
+}
+
+.icon-btn[aria-pressed="false"] {
+  opacity: 0.45;
+  text-decoration: line-through;
+}
+
+.icon-btn--dark {
+  background: var(--surface-soft);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.icon-btn--dark:hover {
+  background: #e2eaf6;
+}
+
+.cart-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  height: 42px;
+  padding: 0 0.95rem;
+  border-radius: 999px;
+  border: none;
+  background: linear-gradient(135deg, var(--gold), #ffdc6b);
+  color: var(--navy);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(244, 197, 66, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cart-btn svg {
+  width: 20px;
+  height: 20px;
+}
+
+.cart-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(244, 197, 66, 0.45);
+}
+
+.cart-btn.is-bump {
+  animation: cartBump 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes cartBump {
+  0% { transform: scale(1); }
+  45% { transform: scale(1.16); }
+  100% { transform: scale(1); }
+}
+
+.cart-btn__count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 22px;
+  height: 22px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.menu-btn {
+  display: none;
+}
+
+/* R1.6 [Add]: Guirnalda de luces navideñas colgando bajo el header */
+.lights {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-between;
+  height: 14px;
+  overflow: hidden;
+  border-top: 2px solid #092418;
+  pointer-events: none;
+}
+
+.lights li {
+  position: relative;
+  width: 10px;
+  height: 14px;
+  border-radius: 50% 50% 60% 60%;
+  flex-shrink: 0;
+  animation: twinkle 1.8s infinite alternate;
+}
+
+.lights li::before {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 2px;
+  width: 6px;
+  height: 4px;
+  background: #1a3b2a;
+  border-radius: 2px;
+}
+
+.lights li:nth-child(4n+1) { background: #ff4d5a; box-shadow: 0 3px 10px #ff4d5a; animation-delay: 0s; }
+.lights li:nth-child(4n+2) { background: #ffd84d; box-shadow: 0 3px 10px #ffd84d; animation-delay: 0.45s; }
+.lights li:nth-child(4n+3) { background: #2ee67a; box-shadow: 0 3px 10px #2ee67a; animation-delay: 0.9s; }
+.lights li:nth-child(4n+4) { background: #46b5ff; box-shadow: 0 3px 10px #46b5ff; animation-delay: 1.35s; }
+
+@keyframes twinkle {
+  0%, 35% { opacity: 0.45; transform: scale(0.92); }
+  100% { opacity: 1; transform: scale(1.06); }
+}
+
+/* ==========================================================================
+   R1.8 [Add]: Botones y botones con cascabeles animados
+   ========================================================================== */
+.btn,
+.btn-bell {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  border: none;
+  border-radius: 999px;
+  font-weight: 700;
+  cursor: pointer;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.btn {
+  padding: 0.72rem 1.35rem;
+  font-size: 0.95rem;
+}
+
+.btn--lg {
+  padding: 0.92rem 1.7rem;
+  font-size: 1rem;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.btn--gold {
+  background: linear-gradient(135deg, #ffd84d, var(--gold-deep));
+  color: #1f1400;
+  box-shadow: 0 10px 26px rgba(244, 197, 66, 0.38);
+}
+
+.btn--gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 32px rgba(244, 197, 66, 0.5);
+}
+
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+  border: 1.5px solid rgba(255, 255, 255, 0.35);
+}
+
+.btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.22);
+  transform: translateY(-2px);
+}
+
+.btn--primary {
+  background: var(--blue);
+  color: #fff;
+}
+
+.btn--primary:hover {
+  background: #0b5db8;
+}
+
+.btn--whatsapp {
+  background: linear-gradient(135deg, #25d366, var(--wa-dark));
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(28, 168, 79, 0.32);
+}
+
+.btn--whatsapp svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.btn--whatsapp:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(28, 168, 79, 0.45);
+}
+
+/* R2 [Add]: Botón TikTok y grupo horizontal de acciones sociales */
+.btn--tiktok {
+  background: linear-gradient(135deg, #121216, #25252d);
+  color: #fff;
+  box-shadow: 0 10px 24px rgba(18, 18, 22, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.btn--tiktok svg {
+  width: 20px;
+  height: 20px;
+  color: #25f4ee;
+  filter: drop-shadow(1.5px 1px 0 #fe2c55);
+  flex-shrink: 0;
+}
+
+.btn--tiktok:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(18, 18, 22, 0.42);
+}
+
+.social-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* R1.6 [Add] / R5 [Update]: Botón de agregar transparente; se pinta suavemente al pasar el cursor */
+.btn-bell {
+  padding: 0.65rem 1.1rem;
+  font-size: 0.9rem;
+  background: transparent;
+  color: var(--navy);
+  border: 1.5px solid rgba(11, 29, 58, 0.34);
+  box-shadow: none;
+  flex: 1;
+}
+
+.btn-bell--lg {
+  padding: 0.88rem 1.45rem;
+  font-size: 0.98rem;
+}
+
+.btn-bell .bell {
+  color: var(--gold-deep);
+  transition: color 0.2s ease;
+}
+
+.btn-bell:hover,
+.btn-bell:focus-visible {
+  background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+  color: #fff;
+  border-color: var(--navy);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(11, 29, 58, 0.24);
+}
+
+.btn-bell:hover .bell,
+.btn-bell:focus-visible .bell {
+  color: var(--gold);
+}
+
+.bells {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 0.1rem;
+}
+
+.bell {
+  width: 17px;
+  height: 17px;
+  color: var(--gold);
+  transform-origin: 50% 18%;
+  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+}
+
+.bell--l {
+  transform: rotate(-14deg);
+}
+
+.bell--r {
+  margin-left: -5px;
+  transform: rotate(16deg);
+}
+
+.btn:hover .bell--l,
+.btn-bell:hover .bell--l,
+.is-ringing .bell--l {
+  animation: jingleLeft 0.55s ease-in-out;
+}
+
+.btn:hover .bell--r,
+.btn-bell:hover .bell--r,
+.is-ringing .bell--r {
+  animation: jingleRight 0.55s ease-in-out;
+}
+
+@keyframes jingleLeft {
+  0%, 100% { transform: rotate(-14deg); }
+  25% { transform: rotate(-34deg); }
+  55% { transform: rotate(10deg); }
+  80% { transform: rotate(-22deg); }
+}
+
+@keyframes jingleRight {
+  0%, 100% { transform: rotate(16deg); }
+  25% { transform: rotate(36deg); }
+  55% { transform: rotate(-8deg); }
+  80% { transform: rotate(24deg); }
+}
+
+.link-btn {
+  background: none;
+  border: 1.5px solid var(--border);
+  border-radius: 999px;
+  padding: 0.58rem 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--navy);
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.link-btn:hover {
+  background: var(--surface-soft);
+  border-color: var(--blue);
+  color: var(--blue);
+}
+
+.link-btn--muted {
+  width: 100%;
+  margin-top: 0.6rem;
+  border: none;
+  color: var(--muted);
+}
+
+.link-btn--muted:hover {
+  background: transparent;
+  color: var(--red);
+}
+
+/* ==========================================================================
+   R1.6 [Add]: HERO NAVIDEÑO (cielo, luna, trineo con renos, bolas y vitrina)
+   ========================================================================== */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 80% 20%, rgba(255, 224, 130, 0.14), transparent 45%),
+    radial-gradient(circle at 18% 70%, rgba(214, 40, 57, 0.22), transparent 52%),
+    linear-gradient(155deg, #07142b 0%, #0e2a58 55%, #163d73 100%);
+  color: #fff;
+  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-bottom: clamp(5rem, 9vw, 7.5rem);
+}
+
+.hero__sky {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Estrellas sutiles */
+.hero__sky::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(2px 2px at 12% 18%, rgba(255, 255, 255, 0.75), transparent),
+    radial-gradient(1.5px 1.5px at 26% 42%, rgba(255, 255, 255, 0.6), transparent),
+    radial-gradient(2px 2px at 48% 15%, rgba(255, 240, 180, 0.8), transparent),
+    radial-gradient(1.5px 1.5px at 67% 28%, rgba(255, 255, 255, 0.7), transparent),
+    radial-gradient(2px 2px at 88% 45%, rgba(255, 255, 255, 0.65), transparent),
+    radial-gradient(1.5px 1.5px at 36% 68%, rgba(255, 255, 255, 0.5), transparent);
+}
+
+.hero__moon {
+  position: absolute;
+  top: 28px;
+  right: 8%;
+  width: clamp(72px, 10vw, 120px);
+  height: clamp(72px, 10vw, 120px);
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 35%, #fffbe6, #fde68a 70%, #f59e0b);
+  box-shadow: 0 0 55px rgba(253, 230, 138, 0.55);
+  opacity: 0.9;
+}
+
+/* R1.6 [Add]: Trineo y 3 renos cruzando el cielo */
+.sleigh {
+  position: absolute;
+  top: 48px;
+  left: -340px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: rgba(255, 244, 214, 0.92);
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, 0.45));
+  animation: flyAcross 22s linear infinite;
+}
+
+.sleigh__deer {
+  width: 48px;
+  height: 34px;
+  animation: deerBounce 0.9s ease-in-out infinite alternate;
+}
+
+.sleigh__deer--lead {
+  position: relative;
+}
+
+.sleigh__deer:nth-child(2) { animation-delay: 0.18s; }
+.sleigh__deer:nth-child(3) { animation-delay: 0.36s; }
+
+.sleigh__body {
+  width: 68px;
+  height: 40px;
+  color: var(--gold);
+}
+
+@keyframes flyAcross {
+  0% { transform: translateX(0) translateY(16px) scale(0.85); opacity: 0; }
+  8% { opacity: 1; }
+  50% { transform: translateX(65vw) translateY(-16px) scale(1); }
+  92% { opacity: 1; }
+  100% { transform: translateX(calc(100vw + 420px)) translateY(10px) scale(0.9); opacity: 0; }
+}
+
+@keyframes deerBounce {
+  0% { transform: translateY(0) rotate(-3deg); }
+  100% { transform: translateY(-6px) rotate(4deg); }
+}
+
+/* R1.6 [Add]: Bolas navideñas CSS (inspiradas en las imágenes de referencia) */
+.ornaments {
+  position: absolute;
+  top: 0;
+  inset-inline: 0;
+  display: flex;
+  justify-content: space-between;
+  padding-inline: 3%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.ornament {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform-origin: top center;
+  animation: sway 4.2s ease-in-out infinite;
+  animation-delay: var(--d, 0s);
+}
+
+.ornament::before {
+  content: "";
+  width: 2px;
+  height: var(--len, 60px);
+  background: linear-gradient(to bottom, rgba(244, 197, 66, 0.9), rgba(244, 197, 66, 0.35));
+}
+
+.ornament__ball {
+  position: relative;
+  display: block;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  box-shadow: inset -6px -8px 14px rgba(0, 0, 0, 0.35), 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* Casquillo metálico de la esfera */
+.ornament__ball::before {
+  content: "";
+  position: absolute;
+  top: -7px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 14px;
+  height: 8px;
+  border-radius: 3px 3px 0 0;
+  background: linear-gradient(90deg, #b8860b, #ffe066, #b8860b);
+}
+
+/* Brillo y destello estrella */
+.ornament__ball::after {
+  content: "✶";
+  position: absolute;
+  top: 8px;
+  left: 10px;
+  font-style: normal;
+  font-size: 16px;
+  line-height: 1;
+  color: rgba(255, 255, 255, 0.78);
+  text-shadow: 10px 12px 0 rgba(255, 255, 255, 0.45);
+}
+
+.ornament--red .ornament__ball { background: radial-gradient(circle at 30% 28%, #ff7b89, #d62839 58%, #7a0e1b); }
+.ornament--gold .ornament__ball { background: radial-gradient(circle at 30% 28%, #fff4b8, #f4c542 58%, #9b6c08); }
+.ornament--green .ornament__ball { background: radial-gradient(circle at 30% 28%, #6ee79b, #1f8a4c 58%, #0c4524); }
+.ornament--pearl .ornament__ball { background: radial-gradient(circle at 30% 28%, #ffffff, #e6dcc6 60%, #a89979); }
+.ornament--blue .ornament__ball { background: radial-gradient(circle at 30% 28%, #7ed0ff, #0e6fd8 58%, #073873); }
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(4deg); }
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(2rem, 4vw, 4rem);
+}
+
+.hero__eyebrow {
+  margin: 0 0 0.5rem;
+  display: inline-block;
+  padding: 0.25rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(214, 40, 57, 0.25);
+  border: 1px solid rgba(244, 197, 66, 0.45);
+  color: var(--gold);
+  font-size: 1.25rem;
+}
+
+.hero__title {
+  margin: 0 0 1rem;
+  font-size: clamp(2.1rem, 4.4vw, 3.45rem);
+  font-weight: 900;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.hero__lead {
+  margin: 0 0 1.7rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: clamp(1rem, 1.5vw, 1.12rem);
+  max-width: 56ch;
+}
+
+.hero__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-bottom: 2rem;
+}
+
+/* R1.6 [Add]: Countdown navideño */
+.countdown {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.9rem 1.25rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(8px);
+}
+
+.countdown__label {
+  margin: 0;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.countdown__grid {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.countdown__cell {
+  min-width: 56px;
+  text-align: center;
+  padding: 0.4rem 0.55rem;
+  border-radius: var(--radius-sm);
+  background: rgba(7, 20, 43, 0.55);
+}
+
+.countdown__cell span {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.countdown__cell small {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+/* R1.3 [Add]: Vitrina rotativa en hero */
+.showcase {
+  position: relative;
+  min-height: 360px;
+  display: grid;
+  place-items: center;
+}
+
+.showcase__glow {
+  position: absolute;
+  width: 310px;
+  height: 310px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(244, 197, 66, 0.34), rgba(14, 111, 216, 0.16) 55%, transparent 72%);
+  filter: blur(8px);
+  animation: pulseGlow 4s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { transform: scale(0.95); opacity: 0.85; }
+  50% { transform: scale(1.06); opacity: 1; }
+}
+
+/* R5 [Update]: Vitrina del Hero en cristal ahumado para eliminar el contraste duro blanco/oscuro */
+.showcase__item {
+  position: absolute;
+  margin: 0;
+  padding: 1.1rem;
+  width: min(100%, 348px);
+  border-radius: var(--radius-lg);
+  background: rgba(11, 29, 58, 0.56);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #fff;
+  box-shadow: 0 20px 44px rgba(4, 12, 28, 0.42);
+  text-align: center;
+  opacity: 0;
+  transform: translateY(16px) scale(0.94);
+  pointer-events: none;
+  transition: opacity 0.55s ease, transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.showcase__item.is-active {
+  position: relative;
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.showcase__frame {
+  background: rgba(241, 245, 249, 0.92);
+  border-radius: 14px;
+  padding: 0.85rem;
+  display: grid;
+  place-items: center;
+}
+
+.showcase__item img {
+  height: 215px;
+  width: 100%;
+  object-fit: contain;
+  margin-inline: auto;
+}
+
+.price-tag {
+  margin-top: 0.9rem;
+  padding-top: 0.75rem;
+  border-top: 1px dashed rgba(255, 255, 255, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.price-tag span {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #fff;
+}
+
+.price-tag del {
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+/* R5 [Update]: Precio destacado en dorado suave sobre el cristal oscuro del Hero */
+.price-tag strong {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--gold);
+}
+
+.hero__drift {
+  position: absolute;
+  bottom: -1px;
+  left: 0;
+  width: 100%;
+  height: 68px;
+  z-index: 2;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   R1.8 [Add]: Franja de beneficios, categorías y cabeceras de sección
+   ========================================================================== */
+.perks {
+  list-style: none;
+  margin: -2.2rem 0 0;
+  padding: 1.3rem 1.5rem;
+  position: relative;
+  z-index: 5;
+  background: var(--surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+}
+
+.perk {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+/* R4 [Update]: Íconos de beneficios en tono corporativo sobrio */
+.perk svg {
+  width: 34px;
+  height: 34px;
+  padding: 6px;
+  border-radius: 10px;
+  background: #eff6ff;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.perk strong {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.25;
+}
+
+.perk span {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.section__head {
+  text-align: center;
+  margin-bottom: 2.2rem;
+}
+
+/* R4 [Update]: Etiqueta de sección sobria con alto contraste */
+.section__kicker {
+  margin: 0 0 0.25rem;
+  font-weight: 700;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--green);
+}
+
+.section__kicker.festive {
+  text-transform: none;
+  letter-spacing: 0.02em;
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+
+.section__title {
+  margin: 0;
+  font-size: clamp(1.65rem, 3vw, 2.35rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.section__title--light {
+  color: #fff;
+}
+
+.section__more {
+  margin-top: 2.5rem;
+  text-align: center;
+}
+
+.section__kicker--festive {
+  color: var(--red) !important;
+}
+
+/* R5 [Update]: Grilla flexible para 7 categorías (electrodomésticos + carritos) */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 1rem;
+}
+
+.category-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.55rem;
+  padding: 1.15rem 0.75rem;
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category-tile:hover {
+  transform: translateY(-5px);
+  border-color: var(--navy);
+  box-shadow: var(--shadow-md);
+}
+
+.category-tile img {
+  height: 82px;
+  width: 100%;
+  object-fit: contain;
+  transition: transform 0.25s ease;
+}
+
+.category-tile:hover img {
+  transform: scale(1.07);
+}
+
+.category-tile__name {
+  font-weight: 700;
+  font-size: 0.92rem;
+}
+
+.category-tile__count {
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* R5 [Update]: Fondo perlado suave para Destacados (las fotos no chocan con fondo oscuro) */
+.section--festive {
+  background: linear-gradient(180deg, #edf2f8 0%, #f8fafc 100%);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+/* ==========================================================================
+   R1.2 & R1.3 [Add]: Tarjetas de producto & Ofertas
+   ========================================================================== */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.4rem;
+}
+
+.product-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-md);
+  border-color: #c5d4e8;
+}
+
+/* R4 [Update]: Ribete discreto en burdeos y badge de descuento en verde esmeralda formal */
+.product-card__ribbon {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  z-index: 3;
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 3px 8px rgba(120, 20, 33, 0.22);
+}
+
+.product-card__badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 3;
+  padding: 0.22rem 0.58rem;
+  border-radius: 999px;
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+  color: var(--emerald);
+  font-size: 0.76rem;
+  font-weight: 800;
+}
+
+.product-card__media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: 230px;
+  width: 100%;
+  padding: 1.15rem;
+  border: none;
+  border-bottom: 1px solid var(--surface-soft);
+  /* R5 [Update]: Fondo neutro ultrasuave para armonizar fotos */
+  background: #fafbfd;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.product-card__media img {
+  max-height: 196px;
+  width: auto;
+  object-fit: contain;
+  transition: transform 0.35s ease;
+}
+
+.product-card__media::after {
+  content: "Ver detalle";
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  padding: 0.24rem 0.65rem;
+  border-radius: 999px;
+  background: rgba(11, 29, 58, 0.85);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.product-card__media:hover img {
+  transform: scale(1.06);
+}
+
+.product-card__media:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.product-card__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 1.05rem 1.15rem 1.15rem;
+}
+
+.product-card__brand {
+  margin: 0 0 0.15rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+}
+
+.product-card__name {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.32;
+}
+
+.product-card__spec {
+  margin: 0 0 0.75rem;
+  font-size: 0.84rem;
+  color: var(--muted);
+}
+
+.product-card__prices {
+  margin: auto 0 0.9rem;
+  display: flex;
+  align-items: baseline;
+  gap: 0.55rem;
+}
+
+.product-card__prices del {
+  font-size: 0.88rem;
+  color: var(--muted);
+}
+
+/* R4 [Update]: Precios 100% formales en carbón oscuro (#0f172a), sin rojo saturado */
+.product-card__prices strong {
+  font-size: 1.32rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.product-card[data-offer="true"] .product-card__prices strong {
+  color: var(--ink);
+}
+
+.product-card__actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* ==========================================================================
+   R1.1, R1.2 & R1.3 [Add]: Page Hero, Ofertas agrupadas y Toolbar catálogo
+   ========================================================================== */
+.page-hero {
+  color: #fff;
+  padding-block: clamp(2.4rem, 5vw, 3.8rem);
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* R4 [Update]: Encabezados de página sobrios y elegantes sin bloques rojo neón */
+.page-hero--red {
+  background: linear-gradient(135deg, #0b1d3a 0%, #172e52 60%, #681724 100%);
+}
+
+.page-hero--green {
+  background: linear-gradient(135deg, #0b1d3a 0%, var(--green) 100%);
+}
+
+.page-hero--blue {
+  background: linear-gradient(135deg, var(--navy), #1a4b8c);
+}
+
+.page-hero__kicker {
+  margin: 0 0 0.2rem;
+  font-size: 1.6rem;
+  color: var(--gold);
+}
+
+.page-hero__title {
+  margin: 0 0 0.6rem;
+  font-size: clamp(1.85rem, 3.8vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1.15;
+}
+
+.page-hero__lead {
+  margin: 0 auto;
+  max-width: 60ch;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.offer-group + .offer-group {
+  margin-top: 3rem;
+}
+
+.offer-group__title {
+  margin: 0 0 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 800;
+}
+
+/* R4 [Update]: Línea divisora discreta en ofertas agrupadas */
+.offer-group__title::after {
+  content: "";
+  height: 2px;
+  flex: 1;
+  background: linear-gradient(90deg, var(--border), transparent);
+}
+
+/* Toolbar Catálogo */
+.toolbar {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.1rem;
+  margin-bottom: 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.chip {
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  font-size: 0.87rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.chip:hover {
+  border-color: var(--blue);
+}
+
+.chip.is-active {
+  background: var(--navy);
+  border-color: var(--navy);
+  color: #fff;
+}
+
+.toolbar__row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.search {
+  position: relative;
+  flex: 1 1 240px;
+}
+
+.search svg {
+  position: absolute;
+  top: 50%;
+  left: 12px;
+  transform: translateY(-50%);
+  width: 18px;
+  height: 18px;
+  color: var(--muted);
+  pointer-events: none;
+}
+
+.search input {
+  width: 100%;
+  padding: 0.62rem 0.9rem 0.62rem 2.4rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+}
+
+.search input:focus {
+  outline: 2px solid var(--blue);
+  border-color: transparent;
+}
+
+.switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  user-select: none;
+}
+
+.switch input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.switch__track {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  transition: background-color 0.2s ease;
+}
+
+.switch__track::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s ease;
+}
+
+.switch input:checked + .switch__track {
+  background: var(--emerald);
+}
+
+.switch input:checked + .switch__track::after {
+  transform: translateX(20px);
+}
+
+.select select {
+  padding: 0.58rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.toolbar__count {
+  margin: 0.8rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.empty-state {
+  text-align: center;
+  padding: 3rem 1rem;
+  background: var(--surface);
+  border-radius: var(--radius-md);
+  border: 1px dashed var(--border);
+}
+
+/* ==========================================================================
+   R1.4 [Add]: Modal de Detalle (<dialog>) — Imagen + Ficha al costado
+   ========================================================================== */
+.detail-dialog {
+  width: min(100% - 1.5rem, 980px);
+  max-height: 92vh;
+  padding: 0;
+  border: none;
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow-lg);
+  overflow-y: auto;
+}
+
+.detail-dialog::backdrop {
+  background: rgba(7, 20, 43, 0.72);
+  backdrop-filter: blur(4px);
+}
+
+.detail-dialog[open] {
+  animation: dialogIn 0.25s ease-out;
+}
+
+@keyframes dialogIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+.detail-dialog__close {
+  position: sticky;
+  top: 14px;
+  float: right;
+  margin: 14px 14px 0 0;
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: #fff;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  box-shadow: var(--shadow-sm);
+}
+
+.detail-dialog__close svg {
+  width: 20px;
+  height: 20px;
+}
+
+.detail-dialog__close:hover {
+  background: var(--red);
+  color: #fff;
+  border-color: var(--red);
+}
+
+.detail-dialog__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2rem;
+  padding: 2rem;
+  clear: both;
+}
+
+.detail-dialog__media {
+  position: relative;
+  display: grid;
+  place-items: center;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  min-height: 320px;
+}
+
+.detail-dialog__media img {
+  max-height: 380px;
+  width: auto;
+  object-fit: contain;
+}
+
+.detail-dialog__badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.82rem;
+}
+
+.detail-dialog__brand {
+  margin: 0 0 0.2rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--blue);
+}
+
+.detail-dialog__name {
+  margin: 0 0 0.25rem;
+  font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.detail-dialog__spec {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.detail-dialog__pricing {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.detail-dialog__pricing del {
+  font-size: 1.05rem;
+  color: var(--muted);
+}
+
+/* R4 [Update]: Precio del modal formal y etiqueta de ahorro en esmeralda */
+.detail-dialog__pricing strong {
+  font-size: 1.9rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.detail-dialog__save {
+  padding: 0.24rem 0.72rem;
+  border-radius: 999px;
+  background: var(--emerald-soft);
+  border: 1px solid var(--emerald-border);
+  color: var(--emerald);
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+
+.detail-dialog__stock {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  background: var(--surface-soft);
+  color: var(--navy);
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.detail-dialog__desc {
+  margin: 0 0 1.2rem;
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+.detail-specs {
+  margin: 0 0 1.2rem;
+  padding: 1rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  display: grid;
+  gap: 0.65rem;
+}
+
+.detail-specs > div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+}
+
+.detail-specs dt {
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.detail-specs dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.color-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.color-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.22rem 0.62rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--border);
+  font-size: 0.8rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+/* R5 [Add]: Chips de color interactivos para cambiar la foto del carro en el modal */
+.color-chip--interactive {
+  cursor: pointer;
+}
+
+.color-chip--interactive:hover,
+.color-chip.is-selected {
+  border-color: var(--navy);
+  background: var(--surface-soft);
+}
+
+.color-chip__dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+}
+
+.detail-features h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.94rem;
+}
+
+.detail-features ul {
+  list-style: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
+
+.detail-features li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.45rem;
+  font-size: 0.88rem;
+}
+
+.detail-features svg {
+  width: 17px;
+  height: 17px;
+  color: var(--green-bright);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.detail-dialog__cta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ==========================================================================
+   R1.5 [Add]: Carrito lateral (Drawer)
+   ========================================================================== */
+.drawer-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(7, 20, 43, 0.55);
+  backdrop-filter: blur(2px);
+  z-index: 70;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: min(100vw, 420px);
+  background: var(--surface);
+  z-index: 75;
+  display: flex;
+  flex-direction: column;
+  box-shadow: -12px 0 40px rgba(7, 20, 43, 0.25);
+  transform: translateX(100%);
+  transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.cart-drawer.is-open {
+  transform: translateX(0);
+}
+
+.cart-drawer__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.15rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.cart-drawer__head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cart-drawer__badge {
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: var(--red);
+  color: #fff;
+  font-size: 0.8rem;
+}
+
+.cart-drawer__body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.1rem 1.25rem;
+}
+
+.cart-empty {
+  text-align: center;
+  color: var(--muted);
+  padding: 3rem 1rem;
+}
+
+.cart-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.75rem;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.cart-item__img {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 8px;
+  padding: 4px;
+}
+
+.cart-item__name {
+  margin: 0 0 0.15rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+/* R4 [Update]: Precio del carrito en tono carbón formal */
+.cart-item__price {
+  margin: 0 0 0.45rem;
+  font-size: 0.86rem;
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.qty {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: #fff;
+}
+
+.qty button {
+  width: 26px;
+  height: 26px;
+  border: none;
+  background: none;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.qty__val {
+  min-width: 24px;
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.cart-item__del {
+  background: none;
+  border: none;
+  color: var(--muted);
+  cursor: pointer;
+  padding: 0.35rem;
+}
+
+.cart-item__del svg {
+  width: 18px;
+  height: 18px;
+}
+
+.cart-item__del:hover {
+  color: var(--red);
+}
+
+.cart-drawer__foot {
+  padding: 1.15rem 1.25rem;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+
+.cart-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 0.4rem;
+}
+
+.cart-total strong {
+  font-size: 1.45rem;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.cart-note {
+  margin: 0 0 0.9rem;
+  font-size: 0.78rem;
+  color: var(--muted);
+}
+
+/* ==========================================================================
+   R1.7 [Add]: Vistas Nosotros, Contáctanos y Ubicación
+   ========================================================================== */
+.about-grid,
+.contact-grid,
+.location-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 2rem;
+  align-items: stretch;
+}
+
+.about-card,
+.about-visual,
+.contact-info,
+.contact-form,
+.location-card,
+.value-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: clamp(1.4rem, 3vw, 2.1rem);
+  box-shadow: var(--shadow-sm);
+}
+
+/* R2 [Update]: Grilla adaptable para 4 métricas (incluye 7 tiendas) */
+.about-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(115px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--border);
+}
+
+/* R4 [Update]: Métricas y acentos de Nosotros/Contacto/Ubicación sobrios */
+.about-stats strong {
+  display: block;
+  font-size: 1.7rem;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.about-stats span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.about-visual {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background: linear-gradient(155deg, #f8fbff, #eef4fc);
+}
+
+.about-visual img {
+  max-width: 280px;
+}
+
+.about-visual__tag {
+  margin: 1rem 0 0;
+  font-size: 1.75rem;
+  color: var(--red);
+}
+
+.values-grid {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.value-card svg {
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #eff6ff;
+  color: var(--blue);
+  margin-bottom: 0.8rem;
+}
+
+.value-card h3 {
+  margin: 0 0 0.4rem;
+}
+
+.value-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.contact-list {
+  list-style: none;
+  margin: 1.25rem 0 1.6rem;
+  padding: 0;
+  display: grid;
+  gap: 1.1rem;
+}
+
+.contact-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.contact-list svg {
+  width: 24px;
+  height: 24px;
+  color: var(--navy);
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.contact-list strong {
+  display: block;
+}
+
+.contact-list a {
+  color: var(--wa-dark);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.contact-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form h2 {
+  margin: 0 0 0.25rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.field span {
+  font-size: 0.86rem;
+  font-weight: 600;
+}
+
+.field input,
+.field select,
+.field textarea {
+  padding: 0.7rem 0.9rem;
+  border-radius: var(--radius-sm);
+  border: 1.5px solid var(--border);
+  background: var(--bg);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--blue);
+  border-color: transparent;
+}
+
+.location-card__addr {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.location-card__addr svg {
+  width: 22px;
+  height: 22px;
+  color: var(--navy);
+  flex-shrink: 0;
+}
+
+.location-hours {
+  list-style: none;
+  margin: 1.25rem 0 1.6rem;
+  padding: 0;
+  border-top: 1px solid var(--border);
+}
+
+.location-hours li {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--border);
+  font-size: 0.92rem;
+}
+
+.map-frame {
+  min-height: 360px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.map-frame iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  border: 0;
+}
+
+/* ==========================================================================
+   R4 [Add]: Banner Campaña Carritos a Batería & Guía de Compra (FAQ)
+   ========================================================================== */
+.promo-cars {
+  display: grid;
+  grid-template-columns: 1.35fr 0.65fr;
+  gap: 2rem;
+  align-items: center;
+  padding: clamp(1.6rem, 3.5vw, 2.6rem);
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, #0b1d3a 0%, #16325c 70%, #14532d 100%);
+  color: #fff;
+  box-shadow: var(--shadow-md);
+  border: 1px solid rgba(244, 197, 66, 0.25);
+}
+
+.promo-cars__badge {
+  display: inline-block;
+  margin: 0 0 0.6rem;
+  padding: 0.26rem 0.78rem;
+  border-radius: 999px;
+  background: rgba(244, 197, 66, 0.16);
+  border: 1px solid rgba(244, 197, 66, 0.5);
+  color: var(--gold);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.promo-cars__title {
+  margin: 0 0 0.7rem;
+  font-size: clamp(1.45rem, 2.8vw, 2.05rem);
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.promo-cars__text {
+  margin: 0 0 1.1rem;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.96rem;
+}
+
+.promo-cars__highlights {
+  list-style: none;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.promo-cars__highlights li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.94);
+}
+
+.promo-cars__highlights svg {
+  width: 18px;
+  height: 18px;
+  color: var(--gold);
+  flex-shrink: 0;
+}
+
+.promo-cars__visual {
+  display: grid;
+  place-items: center;
+}
+
+.promo-cars__emblem {
+  width: 100%;
+  max-width: 260px;
+  padding: 1.8rem 1.4rem;
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--gold);
+}
+
+.promo-cars__emblem img {
+  width: 100%;
+  max-height: 165px;
+  object-fit: contain;
+  background: rgba(248, 250, 252, 0.92);
+  border-radius: 12px;
+  padding: 0.65rem;
+}
+
+.promo-cars__emblem span {
+  font-size: 1.65rem;
+  color: #fff;
+}
+
+.promo-cars__emblem small {
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+/* R5 [Add]: Encabezado de la colección completa de carritos */
+.cars-collection__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 2.2rem 0 1.4rem;
+}
+
+.cars-collection__head h3 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.faq-section {
+  padding-top: 0;
+}
+
+.faq-list {
+  max-width: 860px;
+  margin-inline: auto;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.faq-item {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 1.05rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease;
+}
+
+.faq-item[open] {
+  border-color: #cbd5e1;
+}
+
+.faq-item summary {
+  cursor: pointer;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 0.98rem;
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq-item summary::after {
+  content: "+";
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--navy);
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.faq-item[open] summary::after {
+  content: "−";
+}
+
+.faq-item p {
+  margin: 0.75rem 0 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--surface-soft);
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+/* ==========================================================================
+   R1.1 & R1.8 [Add]: Footer, Toast, WhatsApp flotante y Scroll Reveal
+   ========================================================================== */
+.footer {
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.85);
+  padding-top: 3rem;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr 1fr;
+  gap: 2rem;
+  padding-bottom: 2.5rem;
+}
+
+.footer__grid h3 {
+  margin: 0 0 0.8rem;
+  color: #fff;
+  font-size: 1rem;
+}
+
+.footer__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.footer__links a {
+  text-decoration: none;
+  font-size: 0.92rem;
+}
+
+.footer__links a:hover {
+  color: var(--gold);
+}
+
+/* R2 [Update]: WhatsApp y TikTok lado a lado en footer */
+.footer__socials {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.85rem 1.15rem;
+  margin-bottom: 0.6rem;
+}
+
+.footer__wa,
+.footer__tiktok {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.footer__wa {
+  color: var(--gold);
+}
+
+.footer__tiktok {
+  color: #fff;
+}
+
+.footer__wa svg,
+.footer__tiktok svg {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.footer__tiktok svg {
+  color: #25f4ee;
+  filter: drop-shadow(1.5px 1px 0 #fe2c55);
+}
+
+.footer__tiktok:hover {
+  color: var(--gold);
+}
+
+.footer__note {
+  margin: 0;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.footer__bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.footer__bottom p {
+  margin: 0;
+}
+
+.toast {
+  position: fixed;
+  bottom: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 90;
+  padding: 0.75rem 1.35rem;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.92rem;
+  box-shadow: var(--shadow-lg);
+  border: 1.5px solid var(--gold);
+}
+
+/* R2 [Update]: Contenedor flotante con TikTok al costado de WhatsApp */
+.social-float {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.tiktok-float,
+.wa-float {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.75rem 1.1rem;
+  border-radius: 999px;
+  color: #fff;
+  font-weight: 700;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.tiktok-float {
+  background: linear-gradient(135deg, #111115, #272730);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 10px 26px rgba(17, 17, 21, 0.42);
+}
+
+.tiktok-float svg {
+  width: 20px;
+  height: 20px;
+  color: #25f4ee;
+  filter: drop-shadow(1.5px 1px 0 #fe2c55);
+}
+
+.wa-float {
+  background: linear-gradient(135deg, #25d366, var(--wa-dark));
+  box-shadow: 0 10px 26px rgba(20, 132, 61, 0.45);
+}
+
+.wa-float svg {
+  width: 22px;
+  height: 22px;
+}
+
+.tiktok-float:hover,
+.wa-float:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+/* Scroll reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.55s ease, transform 0.55s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ==========================================================================
+   R1.8 [Add]: Responsive & Accesibilidad (reduced-motion)
+   ========================================================================== */
+@media (max-width: 1024px) {
+  .categories {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .perks {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .menu-btn {
+    display: inline-flex;
+  }
+
+  .nav {
+    position: fixed;
+    top: 112px;
+    left: 1rem;
+    right: 1rem;
+    background: var(--navy);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    border-radius: var(--radius-md);
+    padding: 0.9rem;
+    box-shadow: var(--shadow-lg);
+    transform: translateY(-16px);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.22s ease, transform 0.22s ease;
+  }
+
+  .nav.is-open {
+    opacity: 1;
+    transform: translateY(0);
+    pointer-events: auto;
+  }
+
+  .nav__list {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nav__link {
+    justify-content: center;
+  }
+
+  .hero__inner,
+  .detail-dialog__layout,
+  .about-grid,
+  .contact-grid,
+  .location-grid,
+  .footer__grid,
+  .values-grid,
+  .promo-cars {
+    grid-template-columns: 1fr;
+  }
+
+  .ornament:nth-child(even) {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .categories {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .perks {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-specs > div {
+    grid-template-columns: 1fr;
+  }
+
+  /* R2 [Update]: Ocultar etiquetas en móvil para ambos botones flotantes */
+  .tiktok-float span,
+  .wa-float span {
+    display: none;
+  }
+
+  .tiktok-float,
+  .wa-float {
+    padding: 0.85rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

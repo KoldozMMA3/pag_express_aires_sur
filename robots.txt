@@ -1,0 +1,5 @@
+# R4 [Add]: Reglas de rastreo SEO para Express Aires del Sur (Netlify)
+User-agent: *
+Allow: /
+
+Sitemap: https://express-aires-del-sur.netlify.app/sitemap.xml
